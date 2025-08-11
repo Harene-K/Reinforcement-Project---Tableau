@@ -1,0 +1,1001 @@
+order_id,order_date,product_name,product category,product_price,discount,quantiy,country,city,Sales rep,Co2 saved kg
+1,10-11-2021,Hemp Grocery Bag,Personal Care,373.67057,0.18,95,Brazil,São Sebastião do Passé,Aiden Hughes,40.397
+2,05-07-2022,Biodegradable Phone Case,Personal Care,106.95626,0.19,7,France,Toulouse,Isabella Green,25.581
+3,17-07-2023,Hemp Grocery Bag,Personal Care,226.61355,0.2,43,Canada,Oxford,Aiden Hughes,45.232
+4,13-08-2021,Organic Cotton T-Shirt,Electronics,367.19146,0.19,26,Canada,Sherwood Park,James Carter,19.293
+5,23-01-2023,Reusable Silicone Food Bags,Personal Care,214.83325,0.19,28,France,Sedan,Henry Simmons,27.948
+6,26-09-2024,Recycled Paper Towels,Electronics,166.08298,0.17,88,Germany,Gelsenkirchen,Jack Brooks,34.622
+7,02-12-2021,Beeswax Food Wraps,Electronics,407.95528,0.18,66,France,Toulouse,Emma Wright,11.156
+8,28-06-2023,Compostable Trash Bags,Home Essentials,373.80205,0.18,31,Brazil,Novo Hamburgo,Charlotte Cooper,43.565
+9,23-08-2024,Solar Power Bank,Home Essentials,414.51771,0.19,60,France,Compiègne,Noah Mitchell,1.2
+10,30-07-2021,Solar Power Bank,Home Essentials,75.32504,0.17,59,France,Tarbes,Jack Brooks,48.598
+11,06-11-2021,Eco-Friendly Detergent,Electronics,57.54503,0.18,75,France,Challans,Olivia Bennett,47.066
+12,15-02-2022,Natural Deodorant Stick,Personal Care,37.98233,0.18,76,Canada,Sainte-Anne-des-Plaines,Lucas Murphy,27.813
+13,11-10-2021,Reusable Cotton Pads,Personal Care,251.27624,0.18,23,Egypt,Qalyūb,Elijah Lee,23.959
+14,14-05-2024,Solar Garden Light,Electronics,406.38845,0.17,8,Brazil,Igarapé,Noah Mitchell,5.273
+15,27-07-2024,Compostable Trash Bags,Personal Care,230.54138,0.17,74,Brazil,Barra Mansa,Emma Wright,4.513
+16,11-12-2024,Natural Deodorant Stick,Home Essentials,487.0504,0.19,78,Canada,Beaumont,Daniel Kelly,27.796
+17,30-12-2023,Biodegradable Phone Case,Home Essentials,40.89403,0.17,50,France,Marseille,Mia Johnson,36.812
+18,18-04-2022,Beeswax Food Wraps,Home Essentials,232.56433,0.19,4,Brazil,Bom Conselho,Evelyn Hayes,11.526
+19,22-03-2025,Organic Cotton T-Shirt,Personal Care,434.7839,0.18,63,Brazil,Ipiaú,Charlotte Cooper,26.271
+20,07-05-2024,Reusable Cotton Pads,Home Essentials,153.39395,0.17,100,Brazil,Embu,Lucas Murphy,24.494
+21,01-12-2022,Plant-Based Shampoo Bar,Personal Care,282.42595,0.17,62,Brazil,Mineiros,Harper Morris,49.561
+22,16-06-2021,Bamboo Cutlery Set,Personal Care,82.09294,0.19,88,France,Mantes-la-Jolie,Emma Wright,35.072
+23,12-08-2022,Zero-Waste Starter Kit,Home Essentials,91.01361,0.2,31,Brazil,Conchal,Olivia Bennett,35.807
+24,09-11-2022,Stainless Steel Water Bottle,Electronics,473.19382,0.19,71,France,Grenoble,Henry Simmons,47.289
+25,28-12-2022,Wool Dryer Balls,Home Essentials,472.34832,0.19,92,Brazil,Rubiataba,Olivia Bennett,5.833
+26,01-07-2023,Bamboo Toothbrush,Personal Care,68.62839,0.2,35,France,Rungis,Amelia Ward,16.191
+27,10-05-2023,Solar Lantern,Home Essentials,90.23124,0.18,27,France,Nantes,Mia Johnson,31.661
+28,21-02-2024,Organic Cotton T-Shirt,Electronics,89.06179,0.18,1,France,Fosses,James Carter,49.521
+29,01-09-2021,Organic Cotton T-Shirt,Personal Care,181.39468,0.17,28,France,Bordeaux,Lucas Murphy,8.233
+30,09-09-2023,Compostable Trash Bags,Home Essentials,338.4834,0.19,65,Brazil,Paranapanema,Harper Morris,18.936
+31,09-10-2024,Recycled Notebook,Personal Care,468.49715,0.17,89,Canada,Prince Rupert,Henry Simmons,10.009
+32,30-04-2022,Organic Cotton T-Shirt,Home Essentials,176.44473,0.19,43,France,Port-de-Bouc,Jack Brooks,35.607
+33,08-07-2024,Biodegradable Phone Case,Home Essentials,150.67636,0.19,46,France,Bordeaux,Ava Rodriguez,36.6
+34,22-10-2021,Beeswax Food Wraps,Personal Care,109.41982,0.19,94,Canada,Amherstburg,Isabella Green,20.52
+35,26-05-2022,Organic Coffee Pods,Electronics,364.18745,0.18,24,Canada,Fort Smith,Olivia Bennett,25.354
+36,12-09-2024,Organic Coffee Pods,Personal Care,224.98554,0.18,75,Brazil,Posse,Benjamin Scott,40.454
+37,06-09-2024,Solar Power Bank,Home Essentials,312.77338,0.18,59,Canada,Maple Ridge,Jack Brooks,4.51
+38,11-04-2023,Eco-Friendly Dish Sponge,Electronics,266.84873,0.18,60,Brazil,Bela Vista do Paraíso,Charlotte Cooper,13.425
+39,25-05-2023,Stainless Steel Water Bottle,Home Essentials,332.63909,0.19,96,Egypt,Qalyūb,Daniel Kelly,27.417
+40,25-01-2024,Zero-Waste Starter Kit,Electronics,458.31983,0.19,61,France,Mende,Ava Rodriguez,8.89
+41,06-08-2024,Recycled Notebook,Electronics,12.89792,0.17,13,Egypt,Al Khārijah,Olivia Bennett,19.689
+42,07-04-2021,Recycled Paper Towels,Personal Care,69.6891,0.19,71,Brazil,Bezerros,Emma Wright,26.855
+43,06-05-2023,Bamboo Cutlery Set,Electronics,121.26845,0.2,37,Bangladesh,Bherāmāra,Isabella Green,16.054
+44,20-04-2022,Compostable Trash Bags,Electronics,393.58859,0.2,41,Brazil,Barbacena,Jack Brooks,34.748
+45,13-06-2021,Natural Deodorant Stick,Personal Care,20.92449,0.19,35,Netherlands,Zaandam,James Carter,17.365
+46,05-05-2024,Hemp Grocery Bag,Personal Care,195.38222,0.17,38,Canada,Gibsons,Elijah Lee,11.329
+47,31-10-2022,Bamboo Cutlery Set,Personal Care,289.55251,0.18,34,France,Avignon,Ava Rodriguez,33.144
+48,13-11-2021,Solar Garden Light,Home Essentials,403.94094,0.18,55,Brazil,Maringá,Harper Morris,21.668
+49,26-11-2024,Organic Coffee Pods,Personal Care,496.09548,0.19,18,Canada,Manning,Lucas Murphy,48.337
+50,15-03-2024,Zero-Waste Starter Kit,Home Essentials,107.20437,0.17,89,Egypt,El Gouna,Lucas Murphy,41.805
+51,17-04-2021,Plant-Based Shampoo Bar,Electronics,346.47361,0.2,82,France,Auch,Charlotte Cooper,42.299
+52,04-11-2023,Beeswax Food Wraps,Electronics,160.02498,0.18,81,Luxembourg,Leudelange,Olivia Bennett,19.332
+53,22-01-2022,Bamboo Toothbrush,Electronics,202.31064,0.19,78,Brazil,Paulo Afonso,Lucas Murphy,5.946
+54,18-04-2022,Energy-Efficient LED Bulb,Personal Care,121.17166,0.17,66,France,Quimper,Mia Johnson,19.359
+55,30-04-2022,Stainless Steel Water Bottle,Electronics,237.52235,0.19,59,Canada,Sainte-Agathe-des-Monts,Elijah Lee,11.528
+56,18-07-2023,Zero-Waste Starter Kit,Home Essentials,256.0335,0.19,53,Greenland,Narsaq,Olivia Bennett,28.738
+57,25-10-2023,Eco-Friendly Dish Sponge,Electronics,442.59287,0.19,48,Egypt,Shibīn al Kawm,Evelyn Hayes,7.063
+58,20-10-2022,Solar Power Bank,Electronics,41.00864,0.19,82,Brazil,Itanhandu,Aiden Hughes,43.311
+59,20-11-2021,Reusable Silicone Food Bags,Personal Care,297.31829,0.18,67,Brazil,Xanxerê,Elijah Lee,28.314
+60,14-08-2022,Eco-Friendly Detergent,Personal Care,449.06298,0.19,7,Brazil,Botucatu,Daniel Kelly,7.349
+61,25-04-2024,Beeswax Food Wraps,Electronics,431.00922,0.18,35,France,Billère,James Carter,39.084
+62,14-11-2024,Solar Lantern,Home Essentials,102.56198,0.17,88,Canada,Chase,Mia Johnson,35.972
+63,09-08-2024,Solar Lantern,Personal Care,422.51437,0.17,4,France,Croix,Harper Morris,11.958
+64,08-03-2024,Solar Garden Light,Personal Care,214.49633,0.2,95,France,Vitry-sur-Seine,Charlotte Cooper,32.897
+65,30-07-2022,Recycled Notebook,Personal Care,15.91363,0.18,68,Brazil,Caçador,Emma Wright,2.636
+66,25-11-2024,Natural Deodorant Stick,Personal Care,170.05566,0.19,26,Brazil,Presidente Prudente,Harper Morris,2.184
+67,06-10-2022,Refillable Cleaning Spray,Electronics,406.58558,0.18,82,France,Paris 10,Henry Simmons,29.607
+68,30-08-2021,Zero-Waste Starter Kit,Home Essentials,367.27072,0.19,1,Germany,Hamburg Harvestehude,Sophia Adams,28.011
+69,02-08-2021,Refillable Cleaning Spray,Electronics,256.47068,0.18,50,Brazil,Queimados,Emma Wright,12.746
+70,29-07-2024,Natural Deodorant Stick,Home Essentials,356.91468,0.18,42,Germany,Berlin,Lucas Murphy,22.902
+71,24-10-2021,Solar Lantern,Electronics,172.42938,0.18,76,Brazil,Fartura,Sophia Adams,26.713
+72,25-06-2023,Bamboo Cutlery Set,Home Essentials,24.18564,0.19,23,Brazil,Cabo,Harper Morris,35.233
+73,24-06-2022,Zero-Waste Starter Kit,Personal Care,374.97148,0.2,93,Brazil,Nova Venécia,James Carter,23.517
+74,10-06-2021,Organic Cotton T-Shirt,Home Essentials,305.65463,0.18,43,Canada,Roblin,Isabella Green,19.869
+75,25-10-2022,Eco Yoga Mat,Personal Care,256.3347,0.19,46,Brazil,São Bento,Harper Morris,24.256
+76,30-11-2023,Reusable Cotton Pads,Personal Care,462.34903,0.19,21,Canada,Stonewall,Ava Rodriguez,1.798
+77,07-06-2024,Compostable Trash Bags,Home Essentials,387.64027,0.19,2,Egypt,Ismailia,Benjamin Scott,25.719
+78,21-08-2023,Beeswax Food Wraps,Electronics,292.15378,0.17,83,Egypt,Ţalkhā,Evelyn Hayes,18.83
+79,30-01-2022,Eco-Friendly Dish Sponge,Home Essentials,5.20029,0.19,18,Brazil,Santiago,Noah Mitchell,49.471
+80,17-04-2022,Eco Yoga Mat,Electronics,191.92146,0.19,20,France,Castelnaudary,Harper Morris,40.939
+81,03-08-2021,Stainless Steel Water Bottle,Personal Care,245.41157,0.2,20,Brazil,Nazaré da Mata,Jack Brooks,2.022
+82,13-02-2024,Eco-Friendly Dish Sponge,Personal Care,426.17869,0.19,60,Netherlands,Almere Haven,Emma Wright,21.701
+83,12-07-2024,Stainless Steel Water Bottle,Personal Care,224.14303,0.2,61,Bangladesh,Saidpur,Olivia Bennett,44.186
+84,05-12-2024,Solar Lantern,Electronics,90.74936,0.17,26,Brazil,Celso Ramos,Olivia Bennett,24.641
+85,01-07-2022,Bamboo Cutlery Set,Personal Care,43.8233,0.17,21,Brazil,Nortelândia,Emma Wright,13.56
+86,23-01-2022,Biodegradable Phone Case,Electronics,46.05441,0.17,60,Canada,Estevan,Daniel Kelly,4.995
+87,26-08-2021,Plant-Based Shampoo Bar,Home Essentials,432.18778,0.18,85,Brazil,Ribeirão Pires,Charlotte Cooper,12.314
+88,24-07-2021,Recycled Paper Towels,Personal Care,213.49293,0.18,31,Brazil,Gandu,Sophia Adams,29.604
+89,28-07-2024,Refillable Cleaning Spray,Personal Care,191.76393,0.17,14,Canada,Repentigny,Charlotte Cooper,44.473
+90,28-01-2025,Natural Deodorant Stick,Home Essentials,269.17548,0.2,7,France,Lagnieu,Sophia Adams,8.933
+91,02-08-2022,Reusable Cotton Pads,Electronics,420.48271,0.17,97,Brazil,Passa Quatro,Emma Wright,29.654
+92,16-04-2023,Organic Coffee Pods,Home Essentials,56.71527,0.2,39,Bangladesh,Bogra,Olivia Bennett,22.892
+93,21-03-2025,Biodegradable Phone Case,Personal Care,431.27272,0.2,52,France,Nantes,Daniel Kelly,43.447
+94,13-04-2024,Organic Coffee Pods,Electronics,487.19049,0.2,18,Canada,Bouctouche,Liam Thompson,37.267
+95,29-07-2023,Organic Coffee Pods,Home Essentials,31.5239,0.18,37,France,Villefranche-sur-Mer,Elijah Lee,22.148
+96,09-07-2024,Wool Dryer Balls,Personal Care,39.76033,0.18,99,France,Rungis,Olivia Bennett,26.122
+97,10-09-2022,Natural Deodorant Stick,Personal Care,169.87729,0.18,67,Canada,Vulcan,Henry Simmons,10.631
+98,06-01-2022,Eco Yoga Mat,Home Essentials,466.30512,0.17,45,France,Strasbourg,Isabella Green,39.023
+99,05-04-2021,Hemp Grocery Bag,Home Essentials,481.00435,0.19,19,France,Montargis,Jack Brooks,32.019
+100,06-05-2022,Reusable Cotton Pads,Home Essentials,26.446,0.17,16,Netherlands,Ede,James Carter,39.487
+101,01-11-2024,Organic Coffee Pods,Personal Care,89.49756,0.17,9,Bangladesh,Mathba,Daniel Kelly,25.849
+102,16-06-2022,Bamboo Toothbrush,Electronics,437.22458,0.19,96,France,Saint-Maurice-l'Exil,Isabella Green,38.976
+103,08-05-2022,Solar Power Bank,Electronics,180.53905,0.19,34,Brazil,Parobé,Sophia Adams,20.087
+104,21-01-2025,Zero-Waste Starter Kit,Electronics,459.25848,0.2,12,Brazil,Timbaúba,Aiden Hughes,23.852
+105,13-02-2024,Wool Dryer Balls,Personal Care,273.43813,0.2,36,Brazil,Areia Branca,Henry Simmons,1.14
+106,21-05-2024,Recycled Paper Towels,Personal Care,269.90622,0.2,74,France,Loudun,Benjamin Scott,14.524
+107,28-06-2024,Compostable Trash Bags,Personal Care,57.8233,0.18,48,France,Toulouse,Jack Brooks,24.791
+108,30-11-2022,Eco-Friendly Dish Sponge,Personal Care,131.11872,0.17,23,Brazil,Marapanim,Mia Johnson,32.16
+109,21-01-2023,Beeswax Food Wraps,Personal Care,373.73716,0.18,40,France,Lille,Ava Rodriguez,2.157
+110,08-04-2021,Eco Yoga Mat,Home Essentials,480.47869,0.2,24,Brazil,Lins,Ava Rodriguez,44.584
+111,10-02-2022,Recycled Notebook,Electronics,317.82374,0.2,87,Luxembourg,Béreldange,Isabella Green,30.428
+112,12-10-2021,Biodegradable Phone Case,Electronics,131.46122,0.19,65,France,Strasbourg,Jack Brooks,8.372
+113,07-04-2021,Organic Coffee Pods,Personal Care,353.11706,0.2,49,Brazil,Passo Fundo,Emma Wright,17.051
+114,27-02-2024,Recycled Paper Towels,Electronics,156.318,0.18,61,Brazil,Campos Novos,Sophia Adams,22.409
+115,03-06-2024,Plant-Based Shampoo Bar,Personal Care,404.65508,0.18,50,France,Paris 17,Olivia Bennett,46.8
+116,19-05-2023,Bamboo Cutlery Set,Personal Care,346.84513,0.19,95,Canada,Vanderhoof,James Carter,6.581
+117,30-10-2022,Plant-Based Shampoo Bar,Home Essentials,6.42711,0.19,70,Egypt,Cairo,Emma Wright,17.216
+118,18-06-2023,Eco Yoga Mat,Home Essentials,265.09909,0.2,21,Canada,Orillia,Amelia Ward,4.402
+119,29-01-2023,Wool Dryer Balls,Electronics,24.68286,0.17,71,Germany,Freiburg im Breisgau,Harper Morris,2.449
+120,07-02-2024,Recycled Notebook,Personal Care,159.05677,0.2,71,France,Cergy-Pontoise,Jack Brooks,32.04
+121,23-12-2022,Stainless Steel Water Bottle,Home Essentials,107.91751,0.18,73,Bangladesh,Saidpur,Noah Mitchell,22.922
+122,17-04-2021,Bamboo Toothbrush,Personal Care,417.03812,0.19,15,Brazil,Mafra,Noah Mitchell,38.017
+123,31-08-2021,Solar Garden Light,Personal Care,211.05375,0.18,68,Brazil,Maringá,Benjamin Scott,39.114
+124,31-10-2022,Refillable Cleaning Spray,Personal Care,491.62012,0.17,96,Brazil,Mateus Leme,Evelyn Hayes,24.94
+125,08-09-2024,Bamboo Toothbrush,Personal Care,128.97194,0.19,65,Canada,Killam,James Carter,23.468
+126,24-12-2021,Beeswax Food Wraps,Personal Care,493.49662,0.18,71,France,Étampes,Henry Simmons,24.877
+127,10-07-2022,Eco Yoga Mat,Home Essentials,50.11531,0.18,65,Brazil,Butiá,Charlotte Cooper,49.123
+128,27-04-2024,Stainless Steel Water Bottle,Personal Care,117.75925,0.17,9,Netherlands,Bussum,Olivia Bennett,29.493
+129,26-03-2023,Reusable Silicone Food Bags,Personal Care,496.34445,0.18,45,Brazil,Curitiba,Isabella Green,21.423
+130,30-11-2021,Wool Dryer Balls,Personal Care,6.449,0.19,9,France,Orange,Mia Johnson,38.983
+131,22-11-2024,Organic Coffee Pods,Personal Care,373.25323,0.18,7,Brazil,Catanduva,Sophia Adams,46.762
+132,17-02-2025,Plant-Based Shampoo Bar,Home Essentials,169.60179,0.19,2,France,Aubervilliers,Isabella Green,11.657
+133,01-01-2024,Eco-Friendly Detergent,Personal Care,203.08835,0.18,88,France,Orléans,Evelyn Hayes,36.86
+134,09-11-2023,Plant-Based Shampoo Bar,Home Essentials,49.52418,0.19,91,Netherlands,Rotterdam postbusnummers,Jack Brooks,21.733
+135,09-11-2023,Stainless Steel Water Bottle,Personal Care,346.95007,0.18,89,Brazil,Adamantina,Aiden Hughes,4.344
+136,28-11-2024,Beeswax Food Wraps,Home Essentials,40.34974,0.19,84,Canada,Norman Wells,Henry Simmons,4.057
+137,21-07-2021,Beeswax Food Wraps,Home Essentials,425.12529,0.19,96,France,Limoges,Daniel Kelly,24.553
+138,21-04-2021,Eco-Friendly Detergent,Home Essentials,101.65788,0.18,91,Germany,Hamburg Bramfeld,Jack Brooks,30.354
+139,21-11-2022,Recycled Paper Towels,Home Essentials,423.57315,0.18,76,France,Fontenay-sous-Bois,Harper Morris,39.333
+140,22-07-2024,Reusable Silicone Food Bags,Electronics,74.20591,0.19,24,Brazil,Acaraú,Lucas Murphy,34.797
+141,11-05-2023,Biodegradable Phone Case,Home Essentials,153.00985,0.19,71,Brazil,Viçosa,Liam Thompson,16.666
+142,01-04-2021,Organic Coffee Pods,Personal Care,36.05144,0.19,89,Brazil,Cruzeiro,Aiden Hughes,17.455
+143,29-09-2022,Refillable Cleaning Spray,Personal Care,348.00435,0.18,17,France,Rungis,Emma Wright,35.557
+144,13-10-2022,Eco-Friendly Dish Sponge,Home Essentials,163.59601,0.18,65,Brazil,Fonte Boa,Harper Morris,17.208
+145,01-07-2022,Reusable Silicone Food Bags,Personal Care,492.18869,0.2,94,Canada,Thorold,Evelyn Hayes,43.357
+146,29-11-2021,Reusable Silicone Food Bags,Electronics,54.92522,0.17,73,Brazil,Santo Ângelo,Noah Mitchell,45.206
+147,06-05-2024,Organic Cotton T-Shirt,Personal Care,217.34211,0.19,42,France,Troyes,Lucas Murphy,46.548
+148,22-12-2021,Recycled Notebook,Home Essentials,441.3997,0.17,44,Brazil,Miguel Calmon,Aiden Hughes,13.251
+149,25-09-2022,Eco Yoga Mat,Home Essentials,251.6174,0.2,97,Brazil,Caculé,Liam Thompson,34.521
+150,28-09-2024,Recycled Paper Towels,Home Essentials,17.29306,0.19,38,Netherlands,Groningen,Noah Mitchell,39.469
+151,28-04-2022,Compostable Trash Bags,Electronics,111.98433,0.19,9,Germany,Berlin,Elijah Lee,36.498
+152,11-05-2024,Eco Yoga Mat,Personal Care,46.55083,0.18,29,Brazil,Queimados,Jack Brooks,30.665
+153,01-10-2023,Reusable Cotton Pads,Home Essentials,141.21022,0.18,46,Brazil,Oliveira,Olivia Bennett,4.207
+154,30-09-2023,Natural Deodorant Stick,Electronics,296.06955,0.17,59,Brazil,Cristalina,Ava Rodriguez,7.077
+155,24-01-2023,Hemp Grocery Bag,Electronics,175.53805,0.19,76,Brazil,Iporã,Evelyn Hayes,18.833
+156,23-03-2022,Reusable Cotton Pads,Electronics,384.46866,0.18,12,Brazil,Padre Bernardo,Jack Brooks,36.243
+157,01-07-2024,Recycled Paper Towels,Electronics,295.63545,0.18,92,Brazil,Rolândia,Mia Johnson,18.463
+158,05-07-2021,Solar Power Bank,Personal Care,95.11711,0.2,27,Brazil,Espírito Santo do Pinhal,Benjamin Scott,16.609
+159,08-09-2024,Reusable Silicone Food Bags,Personal Care,379.98481,0.19,12,France,Gardanne,Sophia Adams,30.577
+160,13-09-2021,Organic Cotton T-Shirt,Electronics,33.72614,0.2,73,France,Nantes,Liam Thompson,34.837
+161,06-02-2024,Compostable Trash Bags,Home Essentials,233.94892,0.19,20,Brazil,Bariri,Liam Thompson,46.207
+162,14-03-2022,Recycled Paper Towels,Home Essentials,39.6704,0.19,64,Germany,Berlin,Emma Wright,12.904
+163,14-01-2025,Organic Cotton T-Shirt,Personal Care,114.55242,0.18,60,Canada,Belfast,Aiden Hughes,16.525
+164,20-07-2023,Zero-Waste Starter Kit,Electronics,26.73243,0.2,80,Brazil,Cachoeirinha,Jack Brooks,7.251
+165,17-05-2022,Biodegradable Phone Case,Electronics,24.39208,0.18,29,Canada,Sainte-Sophie,Evelyn Hayes,5.135
+166,02-05-2022,Wool Dryer Balls,Home Essentials,396.2173,0.17,43,Brazil,Campo Mourão,Isabella Green,5.205
+167,27-04-2024,Natural Deodorant Stick,Electronics,299.39591,0.2,35,Germany,Berlin,Isabella Green,11.786
+168,24-08-2024,Reusable Silicone Food Bags,Electronics,290.33765,0.2,38,Brazil,Penalva,Benjamin Scott,46.54
+169,13-02-2024,Beeswax Food Wraps,Personal Care,489.85311,0.19,60,Brazil,Piquete,Ava Rodriguez,39.629
+170,31-05-2023,Eco Yoga Mat,Home Essentials,400.53259,0.2,17,France,Clermont-Ferrand,Harper Morris,43.996
+171,17-01-2025,Organic Coffee Pods,Electronics,275.17624,0.19,71,Brazil,Vilhena,Liam Thompson,4.596
+172,03-11-2021,Organic Coffee Pods,Personal Care,99.8445,0.18,54,Canada,Oromocto,Harper Morris,25.789
+173,04-06-2023,Eco-Friendly Detergent,Home Essentials,319.45199,0.2,99,Brazil,Charqueadas,Benjamin Scott,5.309
+174,29-01-2023,Compostable Trash Bags,Personal Care,367.83045,0.2,70,Luxembourg,Bissen,Amelia Ward,2.953
+175,16-07-2022,Wool Dryer Balls,Electronics,212.15118,0.18,36,France,Paris La Défense,Jack Brooks,43.12
+176,20-05-2024,Hemp Grocery Bag,Home Essentials,100.36545,0.19,25,Brazil,Almirante Tamandaré,Lucas Murphy,9.729
+177,12-03-2025,Reusable Cotton Pads,Electronics,374.52424,0.17,20,Brazil,Riachão do Jacuípe,Ava Rodriguez,28.243
+178,31-03-2022,Solar Lantern,Home Essentials,300.75555,0.17,72,France,Chalon-sur-Saône,Henry Simmons,28.009
+179,09-08-2021,Reusable Cotton Pads,Personal Care,298.72285,0.19,89,Brazil,Itapuranga,Emma Wright,26.62
+180,13-03-2022,Solar Power Bank,Electronics,209.73254,0.2,94,Brazil,Biguaçu,Aiden Hughes,4.494
+181,06-08-2022,Solar Garden Light,Home Essentials,307.64189,0.19,70,Brazil,Açu,Charlotte Cooper,4.313
+182,14-05-2024,Biodegradable Phone Case,Home Essentials,193.66248,0.2,2,Brazil,Boa Vista,Liam Thompson,43.228
+183,27-03-2025,Hemp Grocery Bag,Personal Care,211.30776,0.19,97,Germany,Münster,Sophia Adams,8.115
+184,05-08-2024,Hemp Grocery Bag,Home Essentials,329.86659,0.18,65,Brazil,Orlândia,Emma Wright,34.02
+185,19-01-2022,Recycled Paper Towels,Home Essentials,40.1797,0.19,14,Brazil,Cruzeiro do Sul,Aiden Hughes,39.36
+186,14-04-2021,Eco Yoga Mat,Home Essentials,89.87435,0.18,7,Brazil,Jardinópolis,Evelyn Hayes,4.756
+187,11-09-2023,Beeswax Food Wraps,Electronics,387.59139,0.18,6,Brazil,Araguari,Sophia Adams,28.434
+188,14-03-2025,Stainless Steel Water Bottle,Personal Care,317.04426,0.18,52,France,Saint-Lô,Evelyn Hayes,1.322
+189,02-01-2025,Natural Deodorant Stick,Electronics,225.26355,0.2,20,France,Paris 20,Emma Wright,11.543
+190,13-01-2022,Solar Power Bank,Personal Care,37.94918,0.17,76,Brazil,Passo Fundo,Charlotte Cooper,27.3
+191,24-05-2022,Biodegradable Phone Case,Electronics,55.31786,0.17,89,Brazil,Osasco,Mia Johnson,17.183
+192,04-10-2022,Bamboo Cutlery Set,Home Essentials,494.27407,0.17,34,Luxembourg,Müllendorf,Olivia Bennett,11.051
+193,11-01-2022,Beeswax Food Wraps,Personal Care,159.72254,0.18,67,Canada,Coaticook,Benjamin Scott,8.081
+194,23-03-2022,Reusable Silicone Food Bags,Personal Care,162.40092,0.18,87,Australia,Sydney,Benjamin Scott,15.452
+195,05-08-2024,Wool Dryer Balls,Home Essentials,46.05209,0.19,90,Brazil,Colatina,Charlotte Cooper,36.451
+196,27-02-2023,Refillable Cleaning Spray,Personal Care,61.14187,0.18,55,Canada,Aylmer,Harper Morris,20.696
+197,22-08-2024,Eco-Friendly Dish Sponge,Electronics,19.59106,0.19,57,Canada,Richibucto,James Carter,33.333
+198,06-11-2024,Eco-Friendly Detergent,Electronics,167.63471,0.17,72,Canada,Penhold,Henry Simmons,39.166
+199,11-06-2022,Recycled Paper Towels,Home Essentials,248.41172,0.17,74,Brazil,Osasco,Evelyn Hayes,39.719
+200,04-11-2023,Bamboo Toothbrush,Personal Care,411.93757,0.17,64,Canada,Duncan,Noah Mitchell,11.117
+201,17-07-2024,Organic Cotton T-Shirt,Electronics,126.86016,0.19,64,Brazil,Osvaldo Cruz,Henry Simmons,13.45
+202,09-07-2024,Natural Deodorant Stick,Personal Care,146.51043,0.18,27,Brazil,Boa Esperança,Emma Wright,16.154
+203,12-01-2025,Eco-Friendly Dish Sponge,Home Essentials,162.00968,0.2,7,France,Avignon,Liam Thompson,25.514
+204,14-03-2022,Eco-Friendly Dish Sponge,Home Essentials,483.98149,0.2,75,France,Paris 17,Harper Morris,41.61
+205,15-03-2022,Bamboo Toothbrush,Personal Care,206.71291,0.17,71,Brazil,Itabaiana,Mia Johnson,48.097
+206,04-01-2022,Eco Yoga Mat,Personal Care,83.22376,0.17,36,Brazil,Camaçari,Elijah Lee,3.738
+207,29-12-2021,Energy-Efficient LED Bulb,Electronics,82.29174,0.19,3,Canada,Nakusp,Jack Brooks,41.057
+208,19-09-2022,Eco-Friendly Dish Sponge,Personal Care,459.97542,0.18,90,Brazil,Ribeirão Pires,Mia Johnson,43.442
+209,28-09-2023,Bamboo Cutlery Set,Personal Care,450.49721,0.17,72,Brazil,Rio de Janeiro,Ava Rodriguez,32.693
+210,06-05-2022,Solar Garden Light,Personal Care,441.0502,0.18,58,Brazil,Estância Velha,Liam Thompson,32.89
+211,18-12-2021,Compostable Trash Bags,Electronics,428.8122,0.17,2,Netherlands,Delft,Charlotte Cooper,31.944
+212,29-03-2024,Wool Dryer Balls,Electronics,124.85145,0.19,88,Brazil,São Luís,James Carter,35.34
+213,09-11-2022,Eco-Friendly Detergent,Personal Care,234.15805,0.19,35,France,Lille,Harper Morris,26.734
+214,12-11-2021,Zero-Waste Starter Kit,Home Essentials,294.84308,0.19,6,Brazil,Inhumas,Benjamin Scott,31.887
+215,03-04-2024,Bamboo Toothbrush,Personal Care,302.88298,0.18,28,Germany,Berlin,Sophia Adams,14.869
+216,04-01-2023,Beeswax Food Wraps,Electronics,379.04009,0.17,86,Brazil,Palmas de Monte Alto,Charlotte Cooper,4.412
+217,04-06-2024,Recycled Paper Towels,Personal Care,326.70308,0.17,89,Brazil,Brotas,Harper Morris,35.152
+218,11-11-2022,Stainless Steel Water Bottle,Home Essentials,185.25663,0.19,74,Brazil,Maracanaú,Aiden Hughes,29.553
+219,21-03-2023,Recycled Paper Towels,Electronics,351.33579,0.2,22,Netherlands,Amersfoort,Aiden Hughes,14.662
+220,15-07-2024,Beeswax Food Wraps,Personal Care,59.58353,0.19,12,Denmark,København,Ava Rodriguez,17.364
+221,24-05-2023,Stainless Steel Water Bottle,Electronics,236.68857,0.17,7,Brazil,Pirassununga,Ava Rodriguez,8.354
+222,18-07-2023,Solar Lantern,Home Essentials,131.0845,0.2,36,France,Orly,Isabella Green,7.283
+223,24-08-2021,Refillable Cleaning Spray,Home Essentials,300.05523,0.17,22,Luxembourg,Crauthem,Henry Simmons,9.541
+224,16-03-2022,Recycled Paper Towels,Home Essentials,41.88115,0.18,100,France,Thouars,Liam Thompson,44.992
+225,21-10-2024,Eco-Friendly Dish Sponge,Personal Care,263.85355,0.17,51,Brazil,Taboão da Serra,Elijah Lee,41.839
+226,23-08-2023,Stainless Steel Water Bottle,Personal Care,406.08542,0.19,3,Canada,Hantsport,Henry Simmons,48.128
+227,08-01-2024,Organic Cotton T-Shirt,Personal Care,417.43521,0.18,24,Canada,Thorold,Sophia Adams,46.191
+228,07-01-2022,Bamboo Cutlery Set,Home Essentials,432.94258,0.17,6,France,Dunkerque,Benjamin Scott,11.988
+229,22-09-2023,Biodegradable Phone Case,Personal Care,448.64924,0.18,38,Brazil,Padre Bernardo,Henry Simmons,37.288
+230,24-11-2022,Reusable Cotton Pads,Personal Care,238.84688,0.18,20,Brazil,Nova Odessa,Daniel Kelly,28.837
+231,15-05-2021,Recycled Paper Towels,Personal Care,366.86445,0.17,1,France,Tarbes,Charlotte Cooper,15.099
+232,14-11-2024,Reusable Silicone Food Bags,Home Essentials,222.95195,0.17,33,France,Guéret,Olivia Bennett,30.086
+233,09-05-2022,Plant-Based Shampoo Bar,Personal Care,11.63338,0.17,39,Brazil,Iraquara,Emma Wright,30.815
+234,16-09-2021,Refillable Cleaning Spray,Personal Care,89.96802,0.19,63,France,Neuilly-sur-Seine,Benjamin Scott,36.808
+235,19-07-2022,Organic Cotton T-Shirt,Home Essentials,24.21032,0.19,14,Netherlands,Delft,James Carter,48.943
+236,10-11-2022,Wool Dryer Balls,Home Essentials,117.51751,0.17,5,Canada,Moosomin,Daniel Kelly,40.482
+237,13-04-2024,Plant-Based Shampoo Bar,Electronics,400.18638,0.19,40,France,Portet-sur-Garonne,Daniel Kelly,1.471
+238,02-04-2022,Biodegradable Phone Case,Home Essentials,164.55854,0.19,65,Germany,Witzenhausen,Evelyn Hayes,43.906
+239,13-08-2024,Refillable Cleaning Spray,Personal Care,401.31143,0.19,19,France,Morangis,James Carter,19.865
+240,15-11-2021,Stainless Steel Water Bottle,Electronics,16.75619,0.2,26,Canada,Oliver,Aiden Hughes,3.178
+241,09-10-2023,Natural Deodorant Stick,Personal Care,460.03372,0.18,23,France,Créteil,Emma Wright,44.771
+242,01-01-2024,Bamboo Cutlery Set,Home Essentials,87.52088,0.17,7,Brazil,Itapetininga,Evelyn Hayes,15.305
+243,09-07-2023,Refillable Cleaning Spray,Home Essentials,234.1218,0.18,75,Brazil,Almeirim,Elijah Lee,32.101
+244,22-03-2023,Organic Coffee Pods,Home Essentials,114.66377,0.19,95,France,Paris 10,Isabella Green,48.871
+245,14-02-2024,Solar Power Bank,Electronics,178.31891,0.17,64,France,Rennes,Amelia Ward,45.086
+246,16-11-2021,Organic Cotton T-Shirt,Personal Care,146.05044,0.17,90,Brazil,Canela,Charlotte Cooper,33.601
+247,03-05-2022,Solar Lantern,Personal Care,102.56486,0.18,97,Egypt,Fāraskūr,Sophia Adams,36.732
+248,19-12-2024,Natural Deodorant Stick,Personal Care,460.3628,0.19,95,Netherlands,Utrecht (stad),Harper Morris,46.379
+249,09-06-2022,Solar Power Bank,Personal Care,229.9063,0.18,65,France,Vannes,Elijah Lee,14.095
+250,08-06-2021,Bamboo Toothbrush,Home Essentials,287.45869,0.17,19,France,Montesson,Liam Thompson,4.176
+251,28-05-2023,Stainless Steel Water Bottle,Personal Care,81.29364,0.18,14,Brazil,Pacaembu,Harper Morris,45.849
+252,14-07-2022,Eco Yoga Mat,Personal Care,382.65849,0.18,21,France,Le Havre,James Carter,30.956
+253,17-07-2023,Organic Cotton T-Shirt,Personal Care,464.7502,0.18,74,Brazil,Montes Claros,Sophia Adams,41.096
+254,08-07-2023,Solar Lantern,Home Essentials,105.08641,0.18,42,France,Angoulême,Jack Brooks,46.791
+255,16-11-2023,Eco-Friendly Detergent,Personal Care,329.895,0.19,42,France,Nancy,Daniel Kelly,24.558
+256,17-08-2021,Reusable Cotton Pads,Home Essentials,400.64522,0.18,22,Canada,Ladner,Lucas Murphy,38.479
+257,08-08-2023,Solar Garden Light,Electronics,371.54462,0.2,71,France,Ajaccio,Mia Johnson,36.019
+258,07-11-2023,Bamboo Toothbrush,Personal Care,409.53914,0.2,50,Brazil,Olinda,Isabella Green,24.302
+259,08-02-2024,Eco-Friendly Detergent,Electronics,300.17318,0.18,25,Brazil,Limoeiro do Ajuru,Mia Johnson,31.164
+260,22-01-2022,Stainless Steel Water Bottle,Electronics,79.76438,0.17,61,Canada,Beaconsfield,Evelyn Hayes,2.166
+261,29-09-2023,Eco-Friendly Detergent,Electronics,424.53257,0.18,80,Canada,Stettler,Amelia Ward,36.702
+262,26-09-2023,Hemp Grocery Bag,Electronics,438.70576,0.18,81,France,Grenoble,Olivia Bennett,34
+263,10-08-2024,Natural Deodorant Stick,Electronics,288.82471,0.19,73,Brazil,Corupá,Benjamin Scott,20.503
+264,05-09-2021,Organic Coffee Pods,Personal Care,412.69927,0.2,95,Germany,Hamburg,Daniel Kelly,21.774
+265,16-02-2025,Eco Yoga Mat,Home Essentials,8.29959,0.19,57,Brazil,Frederico Westphalen,Benjamin Scott,9.479
+266,08-01-2022,Reusable Silicone Food Bags,Personal Care,368.03502,0.18,54,France,Brest,Noah Mitchell,1.542
+267,03-01-2025,Eco-Friendly Dish Sponge,Home Essentials,25.92752,0.18,20,France,Toulon,Jack Brooks,16.124
+268,05-01-2023,Refillable Cleaning Spray,Personal Care,141.13413,0.18,92,Germany,Leipzig,Isabella Green,43.309
+269,24-06-2023,Solar Power Bank,Home Essentials,88.03945,0.19,75,Canada,Mont-Joli,Lucas Murphy,13.775
+270,17-12-2023,Solar Garden Light,Home Essentials,307.22118,0.18,93,Brazil,Guaçuí,Amelia Ward,37.886
+271,09-11-2023,Natural Deodorant Stick,Personal Care,156.4091,0.2,49,Canada,Saint-Bruno-de-Montarville,Liam Thompson,25.329
+272,30-05-2022,Biodegradable Phone Case,Electronics,249.15459,0.18,28,Brazil,Porto Alegre,Jack Brooks,47.773
+273,12-11-2021,Refillable Cleaning Spray,Electronics,38.88404,0.2,1,Brazil,Cruz Alta,Elijah Lee,27.229
+274,27-10-2021,Energy-Efficient LED Bulb,Electronics,220.99335,0.17,90,Brazil,Cruzeiro do Oeste,Elijah Lee,42.634
+275,19-08-2022,Reusable Silicone Food Bags,Home Essentials,473.75047,0.18,3,Canada,Wingham,Evelyn Hayes,43.446
+276,18-06-2022,Reusable Silicone Food Bags,Electronics,451.89239,0.19,50,Brazil,Matriz de Camaragibe,Sophia Adams,1.457
+277,18-06-2021,Bamboo Cutlery Set,Home Essentials,415.52948,0.2,89,Canada,Fredericton,Emma Wright,34.459
+278,29-10-2024,Biodegradable Phone Case,Electronics,164.92661,0.17,87,France,Antony,Ava Rodriguez,40.687
+279,13-12-2024,Stainless Steel Water Bottle,Electronics,65.98346,0.18,32,Canada,Ladner,Charlotte Cooper,13.669
+280,17-02-2025,Compostable Trash Bags,Electronics,387.58273,0.18,35,France,Neuilly-sur-Seine,Henry Simmons,36.903
+281,14-10-2024,Organic Cotton T-Shirt,Personal Care,16.66685,0.2,29,Canada,Saskatoon,Elijah Lee,34.475
+282,20-02-2023,Stainless Steel Water Bottle,Personal Care,215.00503,0.19,71,Brazil,Ibirama,Noah Mitchell,21.589
+283,17-10-2022,Organic Cotton T-Shirt,Personal Care,286.63771,0.2,73,Canada,Ottawa,Noah Mitchell,32.047
+284,12-07-2022,Bamboo Toothbrush,Electronics,123.28992,0.2,41,Brazil,Rondonópolis,Elijah Lee,43.722
+285,11-02-2022,Beeswax Food Wraps,Personal Care,213.8278,0.2,37,Canada,Deep River,Jack Brooks,34.732
+286,13-02-2023,Organic Coffee Pods,Personal Care,21.56344,0.17,98,France,Le Mans,Sophia Adams,37.816
+287,16-08-2024,Refillable Cleaning Spray,Home Essentials,483.70995,0.17,85,Brazil,Guaíba,Jack Brooks,1.655
+288,07-11-2021,Reusable Silicone Food Bags,Personal Care,443.02613,0.18,58,France,Seynod,Elijah Lee,3.055
+289,15-09-2022,Hemp Grocery Bag,Personal Care,396.58201,0.2,27,France,Valence,James Carter,11.898
+290,16-01-2023,Hemp Grocery Bag,Personal Care,178.6713,0.17,76,France,Romans-sur-Isère,Ava Rodriguez,36.558
+291,05-02-2023,Eco-Friendly Detergent,Personal Care,40.55624,0.19,73,Brazil,Guarabira,Harper Morris,48.502
+292,27-07-2021,Solar Lantern,Personal Care,333.0469,0.2,24,Brazil,Jaboatão,Liam Thompson,30.897
+293,18-02-2025,Recycled Notebook,Personal Care,7.83229,0.18,78,Brazil,Canavieiras,Emma Wright,48.05
+294,19-04-2022,Reusable Cotton Pads,Personal Care,209.2798,0.19,14,Brazil,Ituberá,Amelia Ward,13.43
+295,19-08-2021,Bamboo Toothbrush,Electronics,61.21274,0.18,24,France,Chartres,Amelia Ward,39.165
+296,11-05-2024,Hemp Grocery Bag,Electronics,250.57407,0.18,36,Canada,Matagami,Olivia Bennett,16.977
+297,11-07-2024,Eco Yoga Mat,Electronics,86.9325,0.19,27,Brazil,Atibaia,Amelia Ward,35.782
+298,05-12-2021,Solar Power Bank,Home Essentials,10.4037,0.2,87,Brazil,São Gonçalo do Amarante,Benjamin Scott,39.487
+299,07-09-2021,Bamboo Toothbrush,Personal Care,418.64434,0.2,16,France,Lyon,Elijah Lee,2.471
+300,31-07-2024,Solar Power Bank,Personal Care,273.23158,0.19,46,France,Troyes,Harper Morris,7.929
+301,13-12-2024,Solar Lantern,Home Essentials,182.291,0.18,96,Brazil,Bocaiúva,Liam Thompson,6.42
+302,05-01-2023,Beeswax Food Wraps,Home Essentials,107.23396,0.18,60,Brazil,Lagoa da Prata,James Carter,14.966
+303,29-10-2021,Solar Power Bank,Electronics,465.8561,0.19,8,France,Hendaye,Ava Rodriguez,49.599
+304,06-08-2022,Recycled Paper Towels,Home Essentials,379.74779,0.18,34,Netherlands,Heemskerk,Noah Mitchell,6.487
+305,05-06-2023,Biodegradable Phone Case,Personal Care,291.36281,0.2,72,France,Laval,Henry Simmons,38.202
+306,27-07-2024,Zero-Waste Starter Kit,Electronics,177.30498,0.18,76,Canada,Richmond,Isabella Green,19.821
+307,27-03-2023,Natural Deodorant Stick,Electronics,101.1929,0.18,45,France,Créteil,Mia Johnson,46.068
+308,28-09-2021,Eco-Friendly Dish Sponge,Electronics,475.81185,0.18,20,France,Montpellier,Mia Johnson,29.822
+309,05-07-2024,Reusable Cotton Pads,Home Essentials,132.33885,0.18,56,Netherlands,Beverwijk,Olivia Bennett,7.959
+310,30-08-2023,Plant-Based Shampoo Bar,Home Essentials,142.62241,0.18,75,France,Avignon,Emma Wright,5.724
+311,27-07-2022,Organic Coffee Pods,Personal Care,402.9824,0.18,2,Brazil,Timóteo,Liam Thompson,14.849
+312,11-06-2024,Solar Lantern,Home Essentials,464.69023,0.18,66,France,Noailles,Liam Thompson,39.346
+313,02-07-2022,Eco-Friendly Detergent,Electronics,461.57598,0.18,41,Germany,Hannover,Liam Thompson,40.434
+314,25-02-2024,Plant-Based Shampoo Bar,Personal Care,81.05734,0.2,50,Egypt,Al Bājūr,Henry Simmons,12.053
+315,13-01-2022,Compostable Trash Bags,Electronics,41.26712,0.19,10,Bangladesh,Narsingdi,Lucas Murphy,11.528
+316,07-06-2021,Eco-Friendly Detergent,Personal Care,262.67208,0.19,64,Brazil,Bariri,Emma Wright,7.654
+317,14-09-2023,Solar Garden Light,Home Essentials,310.11262,0.19,24,France,Rouen,Sophia Adams,32.819
+318,16-09-2021,Refillable Cleaning Spray,Electronics,240.56974,0.18,53,Canada,Lévis,Daniel Kelly,28.801
+319,19-06-2024,Wool Dryer Balls,Electronics,492.91559,0.18,22,France,Paris La Défense,James Carter,43.086
+320,18-09-2021,Refillable Cleaning Spray,Personal Care,223.59941,0.2,83,Canada,Swift Current,Jack Brooks,30.03
+321,13-01-2023,Energy-Efficient LED Bulb,Personal Care,374.90822,0.2,21,France,Mundolsheim,James Carter,25.64
+322,21-07-2022,Eco Yoga Mat,Personal Care,209.93919,0.18,72,Germany,Augsburg,James Carter,32.55
+323,29-08-2023,Eco Yoga Mat,Personal Care,241.01371,0.18,96,France,Le Perreux-sur-Marne,Emma Wright,37.481
+324,15-11-2021,Recycled Notebook,Personal Care,326.4316,0.18,61,France,Limoges,Evelyn Hayes,4.816
+325,29-07-2022,Natural Deodorant Stick,Home Essentials,286.22452,0.18,77,Brazil,Forquilhinha,Olivia Bennett,29.491
+326,12-03-2025,Reusable Silicone Food Bags,Personal Care,492.2897,0.18,52,Luxembourg,Erpeldange,Olivia Bennett,34.484
+327,04-08-2024,Solar Power Bank,Home Essentials,298.29499,0.19,28,Germany,Kassel,Noah Mitchell,31.082
+328,25-08-2022,Reusable Silicone Food Bags,Home Essentials,462.90268,0.17,64,Denmark,København,Olivia Bennett,7.603
+329,14-07-2022,Beeswax Food Wraps,Electronics,429.19685,0.19,87,Brazil,Trindade,Jack Brooks,28.957
+330,18-08-2022,Solar Garden Light,Personal Care,462.79124,0.19,50,Brazil,Buíque,Harper Morris,15.304
+331,02-03-2023,Eco Yoga Mat,Personal Care,429.50754,0.17,60,France,Épinal,Aiden Hughes,2.941
+332,22-02-2023,Organic Cotton T-Shirt,Personal Care,168.3623,0.19,39,Canada,Côte-Saint-Luc,Liam Thompson,41.647
+333,01-05-2023,Natural Deodorant Stick,Electronics,19.02525,0.17,67,France,Troyes,Isabella Green,25.899
+334,13-12-2024,Stainless Steel Water Bottle,Electronics,490.64081,0.19,45,Canada,Iqaluit,Ava Rodriguez,32.878
+335,18-08-2023,Bamboo Cutlery Set,Electronics,287.93149,0.17,49,France,Niort,Emma Wright,47.018
+336,02-03-2023,Plant-Based Shampoo Bar,Home Essentials,114.3861,0.18,10,Brazil,Miguel Calmon,Liam Thompson,37.133
+337,03-03-2022,Hemp Grocery Bag,Electronics,492.805,0.19,21,France,Saint-Avold,Isabella Green,45.909
+338,09-08-2021,Organic Cotton T-Shirt,Home Essentials,458.25251,0.17,29,Canada,Saint-Joseph-de-Coleraine,Mia Johnson,40.022
+339,08-04-2024,Hemp Grocery Bag,Home Essentials,370.48281,0.19,46,Netherlands,Enschede,Daniel Kelly,11.977
+340,05-02-2024,Recycled Notebook,Electronics,155.21613,0.19,16,Canada,Invermere,Noah Mitchell,47.467
+341,15-11-2023,Organic Coffee Pods,Electronics,275.28455,0.19,1,Brazil,Santarém,Noah Mitchell,7.263
+342,24-03-2024,Reusable Cotton Pads,Personal Care,292.2717,0.18,4,France,Perpignan,Jack Brooks,22.91
+343,17-12-2023,Solar Power Bank,Electronics,293.23613,0.18,95,France,Limoges,Aiden Hughes,42.481
+344,08-02-2025,Energy-Efficient LED Bulb,Personal Care,152.96159,0.19,86,Brazil,Elias Fausto,Charlotte Cooper,14.208
+345,18-08-2023,Recycled Paper Towels,Electronics,139.49369,0.17,34,Canada,Delaware,Amelia Ward,33.802
+346,01-12-2021,Recycled Notebook,Electronics,322.33665,0.18,8,France,Clermont-Ferrand,Harper Morris,35.348
+347,28-12-2021,Eco Yoga Mat,Electronics,307.27405,0.18,71,Canada,Dollard-Des Ormeaux,Olivia Bennett,40.796
+348,17-03-2024,Reusable Silicone Food Bags,Electronics,349.96182,0.19,28,Brazil,Camanducaia,Amelia Ward,11.344
+349,10-02-2024,Organic Cotton T-Shirt,Electronics,350.19738,0.17,71,Canada,Orangeville,Ava Rodriguez,39.044
+350,15-11-2021,Reusable Silicone Food Bags,Personal Care,229.66182,0.17,27,Brazil,Loanda,Evelyn Hayes,25.407
+351,29-10-2021,Eco-Friendly Detergent,Home Essentials,7.56719,0.19,84,France,Meylan,Lucas Murphy,49.908
+352,29-04-2023,Bamboo Toothbrush,Home Essentials,291.48672,0.19,16,Canada,Sainte-Anne-des-Monts,Isabella Green,9.416
+353,30-06-2024,Zero-Waste Starter Kit,Personal Care,27.37878,0.2,40,Egypt,Qaşr al Farāfirah,Lucas Murphy,14.322
+354,12-09-2021,Energy-Efficient LED Bulb,Personal Care,77.97481,0.18,69,Brazil,Barbacena,Daniel Kelly,27.925
+355,28-03-2022,Eco-Friendly Detergent,Personal Care,406.59245,0.19,51,France,Dijon,Benjamin Scott,24.094
+356,29-01-2025,Recycled Notebook,Home Essentials,283.54037,0.18,27,France,Chantilly,Amelia Ward,26.18
+357,04-04-2024,Solar Garden Light,Electronics,25.65382,0.19,56,Brazil,Bocaiúva,Jack Brooks,41.763
+358,26-04-2022,Compostable Trash Bags,Electronics,9.24581,0.18,86,Brazil,Nova Lima,Henry Simmons,47.899
+359,10-02-2025,Zero-Waste Starter Kit,Home Essentials,76.01904,0.2,41,Brazil,João Câmara,Evelyn Hayes,36.051
+360,04-07-2022,Eco Yoga Mat,Personal Care,179.9937,0.19,60,Brazil,São Miguel do Iguaçu,James Carter,23.677
+361,01-04-2022,Bamboo Cutlery Set,Personal Care,407.92608,0.18,64,France,Limoges,Emma Wright,29.038
+362,09-09-2021,Recycled Notebook,Personal Care,29.52148,0.2,21,Egypt,Kafr Şaqr,Ava Rodriguez,18.692
+363,18-12-2022,Recycled Notebook,Home Essentials,384.33317,0.2,96,France,Orléans,Evelyn Hayes,11.33
+364,10-03-2023,Energy-Efficient LED Bulb,Personal Care,276.81504,0.2,8,Canada,Sainte-Martine,Lucas Murphy,35.006
+365,06-09-2022,Biodegradable Phone Case,Electronics,345.88429,0.18,8,Canada,Catalina,Elijah Lee,35.013
+366,28-02-2024,Recycled Notebook,Electronics,418.91126,0.2,12,Canada,Ajax,Harper Morris,33.596
+367,02-04-2024,Reusable Silicone Food Bags,Home Essentials,181.14912,0.19,65,Brazil,Pôsto Fiscal Rolim de Moura,Lucas Murphy,41.455
+368,18-10-2023,Solar Power Bank,Personal Care,26.13671,0.17,19,Netherlands,Terneuzen,Charlotte Cooper,5.695
+369,15-02-2025,Eco Yoga Mat,Electronics,384.0972,0.17,50,Egypt,Al Khārijah,Olivia Bennett,2.919
+370,24-12-2022,Energy-Efficient LED Bulb,Home Essentials,279.29054,0.2,27,Brazil,Taboão da Serra,Ava Rodriguez,2.442
+371,17-08-2022,Zero-Waste Starter Kit,Home Essentials,461.12385,0.17,19,Brazil,Lajeado,Benjamin Scott,2.963
+372,07-09-2021,Eco-Friendly Detergent,Personal Care,108.55595,0.19,1,Brazil,Guarulhos,James Carter,7.247
+373,24-05-2024,Compostable Trash Bags,Home Essentials,161.61906,0.18,16,Brazil,Indaial,Henry Simmons,29.088
+374,23-11-2022,Solar Lantern,Home Essentials,334.46279,0.2,15,Brazil,Gandu,Henry Simmons,45.232
+375,26-08-2024,Organic Cotton T-Shirt,Personal Care,10.79126,0.18,24,France,Paris 08,Elijah Lee,10.509
+376,07-06-2023,Zero-Waste Starter Kit,Personal Care,47.24473,0.19,95,Egypt,Hihyā,Lucas Murphy,36.535
+377,19-01-2023,Natural Deodorant Stick,Personal Care,50.61711,0.18,37,France,Angoulême,Daniel Kelly,31.9
+378,31-08-2021,Eco Yoga Mat,Personal Care,411.17764,0.19,80,France,Saint-Laurent-du-Var,Emma Wright,36.904
+379,24-04-2022,Eco-Friendly Detergent,Home Essentials,412.94387,0.2,60,Netherlands,Drachten,Lucas Murphy,14.459
+380,25-10-2021,Zero-Waste Starter Kit,Personal Care,117.68743,0.17,36,Brazil,Muriaé,Amelia Ward,21.07
+381,12-12-2023,Recycled Paper Towels,Electronics,168.07612,0.17,97,Brazil,Pirassununga,Harper Morris,48.952
+382,29-06-2023,Beeswax Food Wraps,Personal Care,148.29516,0.19,1,Germany,Reutlingen,James Carter,17.608
+383,18-03-2024,Compostable Trash Bags,Electronics,274.52743,0.19,98,Canada,Cache Creek,Ava Rodriguez,30.453
+384,16-06-2023,Compostable Trash Bags,Electronics,75.74539,0.17,87,Canada,Okanagan,Amelia Ward,5.343
+385,12-11-2023,Organic Cotton T-Shirt,Home Essentials,102.28068,0.18,52,Brazil,Gravataí,Mia Johnson,26.77
+386,22-02-2022,Reusable Cotton Pads,Electronics,58.66888,0.19,44,Bangladesh,Saidpur,Amelia Ward,17.438
+387,11-09-2022,Recycled Notebook,Personal Care,116.32223,0.19,92,Brazil,Buerarema,Amelia Ward,48.358
+388,09-02-2025,Biodegradable Phone Case,Personal Care,210.21541,0.18,70,Brazil,Torres,Daniel Kelly,31.36
+389,14-04-2023,Eco Yoga Mat,Personal Care,245.18125,0.18,29,France,Nanterre,Ava Rodriguez,28.687
+390,24-03-2023,Eco-Friendly Detergent,Electronics,299.93804,0.18,77,France,Rouen,James Carter,37.078
+391,28-03-2024,Recycled Notebook,Electronics,235.73712,0.2,53,Canada,Moosomin,Noah Mitchell,28.042
+392,10-02-2022,Biodegradable Phone Case,Home Essentials,112.44538,0.19,47,Brazil,Posse,Lucas Murphy,46.282
+393,18-10-2024,Organic Cotton T-Shirt,Home Essentials,410.78342,0.18,15,Canada,Smiths Falls,Ava Rodriguez,24.563
+394,06-07-2023,Reusable Silicone Food Bags,Personal Care,53.61189,0.19,56,France,Bobigny,Lucas Murphy,48.876
+395,25-01-2022,Energy-Efficient LED Bulb,Electronics,127.73492,0.19,53,Canada,Montréal-Ouest,Aiden Hughes,30.492
+396,09-11-2024,Plant-Based Shampoo Bar,Personal Care,63.65194,0.18,77,France,Arcueil,James Carter,32.549
+397,13-05-2022,Biodegradable Phone Case,Personal Care,161.08562,0.19,27,Brazil,Iturama,Jack Brooks,46.47
+398,09-05-2024,Bamboo Toothbrush,Home Essentials,138.82318,0.18,76,France,Nîmes,Noah Mitchell,2.269
+399,27-12-2024,Biodegradable Phone Case,Home Essentials,484.31063,0.19,8,Brazil,Tapes,Daniel Kelly,20.118
+400,08-08-2022,Organic Coffee Pods,Electronics,450.88271,0.18,95,Brazil,Frei Paulo,Amelia Ward,29.056
+401,17-07-2021,Recycled Paper Towels,Electronics,131.66573,0.19,34,Brazil,Arinos,Evelyn Hayes,23.544
+402,20-01-2024,Wool Dryer Balls,Personal Care,355.59289,0.18,36,Brazil,Presidente Bernardes,Sophia Adams,38.954
+403,02-04-2021,Compostable Trash Bags,Personal Care,186.06998,0.19,58,Brazil,União da Vitória,Benjamin Scott,32.995
+404,28-09-2022,Solar Garden Light,Electronics,128.87132,0.19,24,Australia,Sydney,Sophia Adams,38.313
+405,08-01-2025,Solar Lantern,Electronics,288.11702,0.19,3,Brazil,Aracati,Noah Mitchell,10.122
+406,20-11-2021,Organic Cotton T-Shirt,Personal Care,440.67802,0.18,37,Canada,Neuville,Noah Mitchell,12.638
+407,02-03-2024,Recycled Paper Towels,Personal Care,478.49603,0.17,5,France,Cran-Gevrier,Sophia Adams,49.76
+408,02-02-2023,Solar Power Bank,Home Essentials,103.28452,0.17,91,Brazil,Caeté,Ava Rodriguez,4.851
+409,10-10-2023,Beeswax Food Wraps,Home Essentials,466.4732,0.19,23,France,Béthune,Benjamin Scott,33.246
+410,23-06-2024,Hemp Grocery Bag,Electronics,400.75654,0.18,30,France,Laon,Daniel Kelly,3.956
+411,10-05-2023,Solar Garden Light,Electronics,419.43059,0.19,84,Brazil,Buriti Alegre,Noah Mitchell,49.226
+412,11-08-2021,Recycled Paper Towels,Electronics,408.28237,0.19,26,Brazil,Osório,Daniel Kelly,27.467
+413,11-07-2021,Reusable Silicone Food Bags,Electronics,31.59225,0.18,72,Brazil,Dom Pedrito,Ava Rodriguez,48.711
+414,24-11-2024,Eco-Friendly Dish Sponge,Electronics,179.50075,0.18,64,France,Alès,Isabella Green,21.253
+415,14-12-2024,Beeswax Food Wraps,Home Essentials,218.01269,0.19,84,Brazil,Ipauçu,Harper Morris,32.217
+416,03-08-2022,Eco-Friendly Detergent,Personal Care,319.30018,0.18,34,Brazil,Vigia,Isabella Green,5.927
+417,18-10-2022,Refillable Cleaning Spray,Electronics,65.56518,0.18,99,Brazil,Cubatão,Harper Morris,6.212
+418,10-03-2022,Organic Coffee Pods,Home Essentials,127.12139,0.18,89,Brazil,Macapá,Mia Johnson,32.695
+419,31-03-2023,Zero-Waste Starter Kit,Home Essentials,224.03602,0.17,85,Brazil,Guaramirim,Harper Morris,34.508
+420,22-11-2021,Bamboo Cutlery Set,Personal Care,324.74356,0.2,19,Canada,Richmond,Charlotte Cooper,17.077
+421,17-05-2021,Stainless Steel Water Bottle,Electronics,81.28386,0.19,36,Germany,Magdeburg,Ava Rodriguez,8.06
+422,28-06-2024,Organic Cotton T-Shirt,Personal Care,426.61646,0.19,86,France,Paris La Défense,Sophia Adams,25.309
+423,04-03-2022,Bamboo Toothbrush,Personal Care,354.36428,0.18,60,France,Charleville-Mézières,Henry Simmons,5.985
+424,04-02-2025,Bamboo Cutlery Set,Electronics,369.59624,0.2,86,Germany,Aachen,Sophia Adams,33.398
+425,04-12-2022,Recycled Paper Towels,Electronics,178.73901,0.18,19,Brazil,Pedregulho,Benjamin Scott,3.99
+426,02-10-2023,Reusable Silicone Food Bags,Home Essentials,139.49128,0.18,40,Brazil,União da Vitória,Noah Mitchell,47.111
+427,24-09-2024,Refillable Cleaning Spray,Electronics,39.86646,0.18,24,Canada,South River,Ava Rodriguez,26.992
+428,20-09-2023,Eco-Friendly Detergent,Electronics,346.26948,0.19,55,France,Arras,Henry Simmons,29.766
+429,25-09-2024,Bamboo Cutlery Set,Personal Care,148.12497,0.18,93,Brazil,Areia Branca,Noah Mitchell,13.516
+430,03-02-2022,Compostable Trash Bags,Personal Care,231.57122,0.18,18,France,Périgueux,Harper Morris,16.754
+431,28-05-2021,Hemp Grocery Bag,Home Essentials,382.76045,0.2,58,Canada,Houston,Mia Johnson,16.594
+432,02-11-2023,Plant-Based Shampoo Bar,Personal Care,282.21373,0.19,80,France,Aurillac,Noah Mitchell,30.178
+433,19-08-2021,Natural Deodorant Stick,Personal Care,75.6033,0.19,93,France,Vagney,Jack Brooks,21.488
+434,21-07-2024,Compostable Trash Bags,Personal Care,288.00232,0.17,72,Brazil,Sarandi,Ava Rodriguez,30.415
+435,12-11-2022,Reusable Silicone Food Bags,Electronics,114.88101,0.2,66,Brazil,Coromandel,Ava Rodriguez,11.337
+436,30-08-2023,Refillable Cleaning Spray,Electronics,59.52194,0.18,27,Germany,Berlin,Benjamin Scott,2.006
+437,12-02-2025,Energy-Efficient LED Bulb,Home Essentials,355.30913,0.2,81,France,Paris 15,James Carter,1.617
+438,16-12-2022,Reusable Cotton Pads,Personal Care,382.93781,0.18,25,Luxembourg,Niedercorn,Benjamin Scott,1.666
+439,05-02-2023,Bamboo Toothbrush,Home Essentials,420.43197,0.18,61,Brazil,Limoeiro de Anadia,Charlotte Cooper,22.583
+440,26-07-2023,Bamboo Toothbrush,Home Essentials,449.46082,0.17,28,Brazil,Nanuque,Benjamin Scott,27.597
+441,10-10-2023,Beeswax Food Wraps,Personal Care,280.59739,0.19,29,Brazil,Vespasiano,Isabella Green,28.341
+442,01-12-2023,Reusable Cotton Pads,Personal Care,145.78698,0.18,76,Netherlands,Leiden,Daniel Kelly,12.548
+443,06-07-2022,Eco Yoga Mat,Electronics,34.34651,0.2,56,Brazil,Duque de Caxias,Sophia Adams,10.703
+444,02-01-2025,Beeswax Food Wraps,Home Essentials,251.03801,0.2,90,France,Dammarie-les-Lys,Elijah Lee,24.028
+445,11-05-2023,Recycled Notebook,Home Essentials,32.20647,0.19,69,Bangladesh,Jessore,Liam Thompson,39.884
+446,17-09-2024,Hemp Grocery Bag,Electronics,464.55493,0.2,69,France,La Roche-sur-Yon,Benjamin Scott,14.775
+447,03-08-2023,Bamboo Cutlery Set,Electronics,445.93088,0.2,21,Brazil,Cachoeira,Charlotte Cooper,6.303
+448,29-06-2023,Hemp Grocery Bag,Personal Care,87.20252,0.19,22,Netherlands,Utrecht (stad),Olivia Bennett,11.592
+449,03-02-2022,Beeswax Food Wraps,Personal Care,480.21195,0.2,68,Egypt,Alexandria,Ava Rodriguez,3.089
+450,15-10-2024,Eco-Friendly Dish Sponge,Personal Care,127.73368,0.17,80,Brazil,Aracati,Benjamin Scott,41.367
+451,10-02-2024,Recycled Paper Towels,Electronics,114.21396,0.18,89,France,Miribel,Elijah Lee,15.185
+452,08-09-2022,Solar Power Bank,Personal Care,99.38053,0.17,80,Brazil,Boa Vista,Benjamin Scott,29.901
+453,27-08-2021,Solar Lantern,Electronics,102.73031,0.17,4,Brazil,Pindaré Mirim,James Carter,28.314
+454,29-04-2022,Wool Dryer Balls,Home Essentials,47.00767,0.18,54,Bangladesh,Muktāgācha,Sophia Adams,10.01
+455,09-01-2023,Reusable Cotton Pads,Home Essentials,253.49675,0.19,1,Brazil,Alenquer,James Carter,22.9
+456,03-10-2023,Beeswax Food Wraps,Electronics,188.60387,0.2,17,Luxembourg,Walferdange,Isabella Green,29.093
+457,15-12-2022,Eco-Friendly Detergent,Home Essentials,391.34266,0.19,17,France,Paris 12,Emma Wright,45.315
+458,22-03-2025,Eco-Friendly Detergent,Personal Care,124.20995,0.17,80,Brazil,Lagoa Seca,Olivia Bennett,15.141
+459,17-04-2023,Reusable Cotton Pads,Electronics,495.99796,0.19,35,Egypt,Al Bājūr,Mia Johnson,10.103
+460,13-09-2024,Stainless Steel Water Bottle,Electronics,288.30215,0.19,43,France,Blois,Sophia Adams,35.059
+461,07-11-2024,Compostable Trash Bags,Personal Care,219.3246,0.2,39,Brazil,Gameleira,Sophia Adams,16.942
+462,28-12-2024,Eco-Friendly Dish Sponge,Home Essentials,381.54146,0.18,25,France,Dijon,Lucas Murphy,6.059
+463,27-12-2024,Compostable Trash Bags,Electronics,396.83231,0.2,27,Canada,Sarnia,Harper Morris,40.365
+464,17-08-2024,Recycled Paper Towels,Electronics,356.38954,0.18,5,France,Bressuire,Olivia Bennett,28.117
+465,02-05-2021,Plant-Based Shampoo Bar,Home Essentials,118.54541,0.17,54,Netherlands,Doetinchem,Aiden Hughes,24.872
+466,02-07-2022,Eco-Friendly Detergent,Electronics,178.57674,0.18,85,France,Chantepie,James Carter,5.624
+467,13-07-2021,Biodegradable Phone Case,Electronics,212.51893,0.17,60,Brazil,Além Paraíba,Liam Thompson,16.312
+468,21-09-2021,Refillable Cleaning Spray,Electronics,353.698,0.19,36,France,Tours,Benjamin Scott,13.592
+469,14-03-2025,Eco-Friendly Dish Sponge,Home Essentials,153.35047,0.19,46,Brazil,Brasília,Olivia Bennett,26.677
+470,22-09-2024,Stainless Steel Water Bottle,Personal Care,473.96145,0.19,42,France,Grenoble,Lucas Murphy,25.904
+471,24-06-2024,Energy-Efficient LED Bulb,Electronics,174.92104,0.19,83,Netherlands,Tilburg,Amelia Ward,46.413
+472,30-06-2023,Beeswax Food Wraps,Electronics,491.94505,0.18,64,Brazil,Patrocínio,Harper Morris,5.055
+473,01-05-2023,Hemp Grocery Bag,Home Essentials,250.79788,0.19,12,Netherlands,Heemskerk,Elijah Lee,28.785
+474,27-11-2021,Organic Cotton T-Shirt,Personal Care,456.8811,0.19,74,Netherlands,Oss,Emma Wright,45.718
+475,09-07-2021,Bamboo Cutlery Set,Electronics,389.88994,0.19,95,Brazil,Arari,James Carter,36.977
+476,25-05-2021,Stainless Steel Water Bottle,Home Essentials,272.57959,0.2,55,Brazil,Piripiri,Lucas Murphy,18.136
+477,20-08-2021,Reusable Silicone Food Bags,Electronics,284.71515,0.2,82,Brazil,Irará,Emma Wright,31.909
+478,25-03-2022,Biodegradable Phone Case,Home Essentials,428.83913,0.17,45,Canada,Côte-Saint-Luc,Lucas Murphy,9.576
+479,29-12-2021,Solar Power Bank,Personal Care,356.58479,0.19,43,Brazil,Sorocaba,Evelyn Hayes,22.499
+480,23-11-2023,Bamboo Cutlery Set,Electronics,140.91594,0.2,62,France,La Rochelle,Henry Simmons,3.672
+481,17-10-2023,Organic Coffee Pods,Electronics,358.13553,0.2,67,Brazil,Teresina,Elijah Lee,36.927
+482,10-07-2024,Natural Deodorant Stick,Personal Care,59.18141,0.18,39,Brazil,Mairinque,Elijah Lee,46.166
+483,23-12-2022,Hemp Grocery Bag,Home Essentials,497.89062,0.19,24,Brazil,Vargem Grande Paulista,Emma Wright,48.311
+484,20-04-2022,Eco Yoga Mat,Personal Care,372.93026,0.18,4,France,Futuroscope,Jack Brooks,12.561
+485,29-10-2021,Solar Power Bank,Home Essentials,463.43813,0.19,82,Brazil,Joaçaba,Harper Morris,13.538
+486,09-04-2024,Recycled Notebook,Home Essentials,199.33573,0.19,100,Canada,Mercier,Henry Simmons,10.983
+487,04-05-2023,Solar Power Bank,Electronics,206.21874,0.17,72,Canada,Pemberton,Elijah Lee,19.548
+488,18-02-2023,Eco-Friendly Dish Sponge,Home Essentials,370.84673,0.19,42,Brazil,Chapecó,Amelia Ward,17.228
+489,26-04-2022,Organic Cotton T-Shirt,Personal Care,250.62685,0.19,5,Brazil,Corrego Grande,Benjamin Scott,41.004
+490,23-08-2021,Organic Cotton T-Shirt,Personal Care,132.14883,0.19,99,France,Montauban,Henry Simmons,37.351
+491,01-10-2022,Zero-Waste Starter Kit,Electronics,475.42915,0.17,96,Brazil,Sapiranga,Sophia Adams,39.568
+492,20-08-2022,Refillable Cleaning Spray,Electronics,387.63843,0.18,13,Bangladesh,Nowlamary,Aiden Hughes,47.1
+493,19-06-2024,Reusable Cotton Pads,Electronics,399.76155,0.2,23,France,Pantin,Charlotte Cooper,17.886
+494,04-05-2024,Zero-Waste Starter Kit,Home Essentials,177.32213,0.2,43,Brazil,São Domingos do Maranhão,Isabella Green,6.586
+495,15-09-2022,Biodegradable Phone Case,Electronics,83.62168,0.19,25,Brazil,Petrolina,Charlotte Cooper,35.124
+496,21-07-2024,Solar Power Bank,Personal Care,248.38992,0.19,70,Canada,Armstrong,Amelia Ward,49.936
+497,03-05-2024,Solar Garden Light,Electronics,484.18218,0.19,13,Brazil,Aimorés,Lucas Murphy,12.788
+498,17-09-2024,Zero-Waste Starter Kit,Home Essentials,44.22364,0.17,45,France,Massy,James Carter,18.693
+499,17-05-2022,Eco Yoga Mat,Personal Care,317.30737,0.18,27,Brazil,Itajubá,Liam Thompson,42.555
+500,18-01-2024,Beeswax Food Wraps,Home Essentials,49.18352,0.2,63,Brazil,Armação,Mia Johnson,18.31
+501,06-11-2022,Organic Coffee Pods,Electronics,445.67158,0.19,32,Canada,Sainte-Adèle,Benjamin Scott,21.912
+502,14-07-2021,Organic Coffee Pods,Personal Care,63.77334,0.17,38,France,Lyon,Emma Wright,46.166
+503,17-10-2021,Organic Cotton T-Shirt,Home Essentials,467.5659,0.19,42,Brazil,Piuí,Evelyn Hayes,10.494
+504,08-01-2023,Zero-Waste Starter Kit,Personal Care,280.62194,0.17,83,Canada,Smithers,Olivia Bennett,27.137
+505,17-11-2021,Reusable Cotton Pads,Home Essentials,6.0648,0.17,80,France,Montreuil,Noah Mitchell,17.188
+506,07-01-2025,Recycled Notebook,Home Essentials,331.59513,0.18,3,Brazil,Pompéia,Noah Mitchell,3.319
+507,25-09-2022,Beeswax Food Wraps,Electronics,179.418,0.19,26,France,Béziers,Harper Morris,32.361
+508,20-02-2025,Natural Deodorant Stick,Home Essentials,313.48151,0.18,19,France,Nantes,Ava Rodriguez,17.304
+509,19-01-2022,Refillable Cleaning Spray,Personal Care,171.30953,0.19,54,Brazil,Francisco Beltrão,Jack Brooks,4.859
+510,16-05-2021,Hemp Grocery Bag,Personal Care,308.02287,0.2,12,Egypt,Al Badārī,Emma Wright,9.041
+511,01-06-2021,Solar Lantern,Home Essentials,473.92874,0.17,45,France,Marseille,Liam Thompson,22.168
+512,10-06-2023,Eco-Friendly Detergent,Home Essentials,279.98953,0.19,96,Brazil,Santa Rita do Sapucaí,Amelia Ward,32.299
+513,01-10-2023,Zero-Waste Starter Kit,Personal Care,297.50424,0.2,85,Brazil,Rio Branco do Sul,Aiden Hughes,31.692
+514,09-09-2024,Organic Coffee Pods,Home Essentials,401.83595,0.2,59,Netherlands,Houten,Lucas Murphy,19.196
+515,13-06-2021,Stainless Steel Water Bottle,Electronics,416.22867,0.18,75,Brazil,Itatiba,Isabella Green,7.843
+516,12-03-2023,Recycled Notebook,Personal Care,375.66406,0.2,54,Brazil,Ponta Grossa,Olivia Bennett,8.158
+517,23-08-2022,Solar Garden Light,Electronics,153.45986,0.18,3,Australia,Melbourne,Jack Brooks,9.884
+518,22-02-2023,Reusable Silicone Food Bags,Home Essentials,250.3813,0.18,26,Germany,Kiel,Benjamin Scott,36.812
+519,16-03-2025,Natural Deodorant Stick,Electronics,257.16979,0.19,93,Brazil,Poá,Lucas Murphy,38.672
+520,09-03-2023,Biodegradable Phone Case,Personal Care,95.23512,0.2,59,Brazil,Itapicuru,Isabella Green,17.418
+521,22-02-2022,Stainless Steel Water Bottle,Personal Care,23.66971,0.19,45,Canada,Flin Flon,Ava Rodriguez,11.603
+522,10-09-2021,Recycled Notebook,Electronics,201.48469,0.2,81,Netherlands,Rotterdam,Henry Simmons,43.627
+523,24-04-2024,Organic Coffee Pods,Electronics,74.06449,0.19,1,France,Labège,Daniel Kelly,7.277
+524,20-01-2024,Organic Coffee Pods,Personal Care,28.81128,0.19,33,France,Grenoble,Isabella Green,30.45
+525,04-03-2023,Recycled Notebook,Electronics,355.78526,0.18,41,Brazil,Portelândia,Noah Mitchell,4.166
+526,17-10-2023,Beeswax Food Wraps,Electronics,132.3528,0.19,11,France,Mérignac,Sophia Adams,9.295
+527,16-08-2022,Compostable Trash Bags,Home Essentials,300.766,0.18,17,Brazil,Esmeraldas,Sophia Adams,26.509
+528,25-07-2023,Reusable Cotton Pads,Personal Care,101.18412,0.17,75,Canada,Mount Pearl,Mia Johnson,49.61
+529,26-10-2024,Solar Lantern,Personal Care,168.35803,0.19,32,Brazil,Biritiba Mirim,Emma Wright,22.013
+530,19-12-2023,Energy-Efficient LED Bulb,Electronics,73.28308,0.19,100,Brazil,Nova Olímpia,Isabella Green,29.208
+531,11-08-2024,Solar Garden Light,Electronics,22.0848,0.18,54,France,Paris La Défense,Lucas Murphy,30.14
+532,18-06-2024,Solar Power Bank,Home Essentials,438.25923,0.17,65,France,Coutances,Benjamin Scott,28.847
+533,16-06-2022,Zero-Waste Starter Kit,Electronics,328.70593,0.18,1,Egypt,Al Minyā,Noah Mitchell,33.034
+534,18-04-2022,Recycled Paper Towels,Electronics,334.06585,0.19,20,Brazil,Porto Calvo,Aiden Hughes,45.62
+535,26-01-2022,Solar Power Bank,Personal Care,186.58802,0.18,11,France,Hénin-Beaumont,Noah Mitchell,26.29
+536,15-06-2022,Recycled Notebook,Personal Care,417.5662,0.17,95,Brazil,Américo Brasiliense,Amelia Ward,13.227
+537,04-08-2021,Energy-Efficient LED Bulb,Electronics,127.47881,0.19,25,France,Montélimar,Noah Mitchell,40.104
+538,08-06-2021,Organic Cotton T-Shirt,Electronics,258.61119,0.19,23,Bangladesh,Chilmāri,Aiden Hughes,40.626
+539,07-12-2022,Solar Lantern,Home Essentials,84.47723,0.18,73,Brazil,Nova Petrópolis,Noah Mitchell,17.01
+540,26-11-2023,Solar Lantern,Personal Care,310.87555,0.2,21,Brazil,Cachoeiras de Macacu,Elijah Lee,37.461
+541,28-01-2022,Compostable Trash Bags,Personal Care,306.46693,0.18,18,Brazil,Itaqui,Daniel Kelly,31.799
+542,14-04-2023,Organic Coffee Pods,Electronics,25.10107,0.18,14,Brazil,Santos Dumont,Emma Wright,11.952
+543,29-12-2024,Solar Power Bank,Personal Care,187.84802,0.19,61,Bangladesh,Panchagarh,Lucas Murphy,1.408
+544,20-05-2021,Plant-Based Shampoo Bar,Personal Care,190.73785,0.19,23,Brazil,Maués,Daniel Kelly,10.59
+545,10-01-2024,Organic Cotton T-Shirt,Home Essentials,217.64168,0.2,5,Brazil,Caçador,Lucas Murphy,33.997
+546,09-09-2021,Recycled Paper Towels,Home Essentials,315.69069,0.2,51,Brazil,Teutônia,Charlotte Cooper,14.195
+547,13-08-2022,Solar Garden Light,Home Essentials,430.18044,0.17,74,Canada,Sainte-Anne-des-Monts,Harper Morris,23.975
+548,17-07-2023,Zero-Waste Starter Kit,Electronics,494.38423,0.19,33,Brazil,Barreiros,Lucas Murphy,27.844
+549,16-09-2024,Recycled Paper Towels,Electronics,493.80368,0.2,12,France,Clermont-Ferrand,Benjamin Scott,30.84
+550,18-07-2021,Solar Power Bank,Electronics,481.86624,0.19,77,Brazil,Guaíba,Aiden Hughes,38.172
+551,06-04-2024,Eco-Friendly Dish Sponge,Electronics,428.18046,0.19,93,France,Montpellier,Henry Simmons,14.129
+552,06-12-2024,Eco-Friendly Detergent,Electronics,401.65569,0.18,4,France,Bonneville,Ava Rodriguez,44.359
+553,27-07-2021,Bamboo Cutlery Set,Home Essentials,104.69036,0.18,79,France,Saint-Dié-des-Vosges,Henry Simmons,15.491
+554,01-08-2022,Beeswax Food Wraps,Personal Care,55.30881,0.18,60,Brazil,Várzea Paulista,Amelia Ward,36.872
+555,21-04-2024,Energy-Efficient LED Bulb,Personal Care,148.72612,0.2,38,Brazil,Loanda,Jack Brooks,5.074
+556,16-04-2024,Stainless Steel Water Bottle,Electronics,309.50555,0.2,69,Canada,Medicine Hat,Henry Simmons,7.634
+557,22-03-2022,Biodegradable Phone Case,Electronics,11.11064,0.2,92,France,Quimperlé,Jack Brooks,22.759
+558,02-03-2023,Reusable Cotton Pads,Personal Care,52.99094,0.19,13,Brazil,Arcos,Evelyn Hayes,18.808
+559,25-11-2023,Stainless Steel Water Bottle,Electronics,444.31691,0.19,71,France,Sotteville-lès-Rouen,Elijah Lee,14.378
+560,19-06-2021,Eco Yoga Mat,Personal Care,168.83622,0.2,49,Brazil,União,Amelia Ward,33.205
+561,15-06-2022,Natural Deodorant Stick,Home Essentials,99.63941,0.19,60,Brazil,Pancas,Henry Simmons,17.571
+562,11-08-2021,Reusable Cotton Pads,Personal Care,102.8949,0.18,49,Canada,Canmore,James Carter,45.183
+563,27-02-2023,Natural Deodorant Stick,Home Essentials,433.06657,0.19,38,France,Paris 07,Benjamin Scott,8.191
+564,04-10-2024,Organic Coffee Pods,Home Essentials,9.52716,0.18,87,Egypt,Al Maţarīyah,Mia Johnson,34.875
+565,20-12-2023,Bamboo Cutlery Set,Home Essentials,105.69698,0.18,1,France,Marseille,Noah Mitchell,14.544
+566,20-04-2023,Bamboo Cutlery Set,Home Essentials,420.56164,0.2,40,Canada,Casselman,Benjamin Scott,28.58
+567,10-07-2023,Solar Lantern,Electronics,58.94508,0.2,30,France,Saumur,Lucas Murphy,4.078
+568,04-02-2025,Compostable Trash Bags,Home Essentials,334.4165,0.18,2,Brazil,Jucás,Jack Brooks,42.285
+569,28-10-2023,Bamboo Toothbrush,Personal Care,280.37452,0.18,44,Brazil,Mascote,Lucas Murphy,2.965
+570,06-05-2021,Organic Coffee Pods,Home Essentials,22.79376,0.18,56,France,Cherbourg-Octeville,Henry Simmons,15.515
+571,20-10-2023,Solar Power Bank,Home Essentials,110.45212,0.19,62,Canada,Pasadena,Aiden Hughes,25.528
+572,15-01-2023,Plant-Based Shampoo Bar,Home Essentials,191.1623,0.19,91,Brazil,Videira,Olivia Bennett,27.762
+573,29-06-2021,Solar Power Bank,Electronics,29.53456,0.18,18,France,Créteil,Emma Wright,9.998
+574,02-09-2023,Refillable Cleaning Spray,Home Essentials,111.693,0.18,54,Germany,Witzenhausen,Noah Mitchell,47.598
+575,09-03-2025,Eco-Friendly Detergent,Electronics,463.65586,0.18,24,France,Nantes,Olivia Bennett,43.854
+576,04-01-2023,Solar Power Bank,Home Essentials,232.02761,0.18,11,France,Saint-Brieuc,Elijah Lee,32.486
+577,26-02-2025,Organic Coffee Pods,Electronics,232.22711,0.19,59,Egypt,Samannūd,Amelia Ward,18.82
+578,31-03-2022,Biodegradable Phone Case,Personal Care,213.16881,0.19,80,France,Roissy Charles-de-Gaulle,Charlotte Cooper,36.358
+579,26-08-2022,Refillable Cleaning Spray,Personal Care,82.28467,0.19,76,France,Reims,Emma Wright,8.719
+580,21-12-2022,Organic Cotton T-Shirt,Personal Care,365.03311,0.19,47,France,Orange,Emma Wright,2.057
+581,24-02-2025,Solar Lantern,Personal Care,95.17253,0.18,50,Australia,Sydney,Liam Thompson,22.385
+582,29-04-2022,Bamboo Toothbrush,Personal Care,305.8624,0.19,79,France,Saint-Laurent-Blangy,Benjamin Scott,43.739
+583,18-07-2023,Eco Yoga Mat,Home Essentials,53.03938,0.17,71,France,Saint-Égrève,Olivia Bennett,47.6
+584,17-08-2023,Recycled Notebook,Personal Care,325.45412,0.19,38,France,Baume-les-Dames,Henry Simmons,42.85
+585,22-06-2021,Refillable Cleaning Spray,Electronics,453.58351,0.18,24,France,Gennevilliers,Daniel Kelly,37.336
+586,22-06-2022,Stainless Steel Water Bottle,Personal Care,62.32048,0.18,74,Brazil,Ribeirão,Charlotte Cooper,28.743
+587,04-12-2021,Organic Coffee Pods,Home Essentials,488.35074,0.18,49,France,Grenoble,Daniel Kelly,42.605
+588,03-05-2022,Bamboo Cutlery Set,Personal Care,313.80628,0.19,7,Canada,Senneterre,Benjamin Scott,38.673
+589,25-05-2023,Solar Lantern,Personal Care,92.38262,0.2,14,Brazil,Trairi,Aiden Hughes,6.609
+590,17-12-2023,Plant-Based Shampoo Bar,Home Essentials,62.2101,0.17,47,France,Vannes,James Carter,21.302
+591,27-09-2022,Eco-Friendly Detergent,Home Essentials,61.62507,0.19,28,Canada,Nanaimo,Sophia Adams,9.669
+592,19-12-2022,Reusable Cotton Pads,Home Essentials,469.31298,0.19,65,France,Roissy Charles-de-Gaulle,Elijah Lee,29.862
+593,22-12-2021,Compostable Trash Bags,Personal Care,73.21617,0.18,10,Brazil,João Câmara,Liam Thompson,15.594
+594,17-03-2025,Wool Dryer Balls,Home Essentials,474.00036,0.18,14,France,Orléans,Olivia Bennett,5.061
+595,13-12-2023,Stainless Steel Water Bottle,Personal Care,431.50699,0.17,5,Brazil,Quirinópolis,Emma Wright,9.5
+596,19-04-2022,Refillable Cleaning Spray,Electronics,84.46907,0.19,72,Brazil,Crato,Elijah Lee,7.141
+597,25-10-2021,Eco-Friendly Dish Sponge,Personal Care,265.00961,0.19,61,Brazil,Barroso,Charlotte Cooper,31.528
+598,18-04-2024,Bamboo Toothbrush,Electronics,367.46613,0.18,72,France,Aix-en-Provence,Elijah Lee,16.974
+599,09-12-2021,Reusable Silicone Food Bags,Electronics,181.85742,0.18,65,Brazil,Goiânia,Mia Johnson,49.146
+600,18-06-2023,Refillable Cleaning Spray,Home Essentials,475.1137,0.17,41,Brazil,Piuí,Charlotte Cooper,40.353
+601,27-10-2022,Organic Coffee Pods,Personal Care,6.32385,0.18,55,France,Villeneuve-la-Garenne,Aiden Hughes,46.92
+602,02-07-2024,Compostable Trash Bags,Personal Care,286.70628,0.17,44,Brazil,Riachão do Jacuípe,Liam Thompson,20.412
+603,22-11-2021,Organic Cotton T-Shirt,Home Essentials,116.81982,0.19,84,Brazil,Birigui,Noah Mitchell,42.593
+604,16-02-2025,Stainless Steel Water Bottle,Personal Care,350.86055,0.2,21,Bangladesh,Bhāndāria,Isabella Green,35.537
+605,16-10-2024,Reusable Silicone Food Bags,Personal Care,243.46362,0.18,9,Brazil,Barras,Benjamin Scott,16.952
+606,06-12-2024,Eco-Friendly Dish Sponge,Electronics,160.25965,0.18,5,Brazil,Medeiros Neto,Sophia Adams,20.065
+607,15-05-2023,Wool Dryer Balls,Electronics,113.29884,0.18,33,France,Nevers,Benjamin Scott,31.811
+608,13-11-2022,Bamboo Toothbrush,Home Essentials,198.69612,0.19,7,Egypt,Al Quşayr,Evelyn Hayes,7.219
+609,05-07-2022,Natural Deodorant Stick,Personal Care,286.70052,0.18,84,Brazil,Monteiro,Evelyn Hayes,39.697
+610,29-11-2024,Compostable Trash Bags,Personal Care,350.82701,0.18,47,Egypt,Al Ḩāmūl,Charlotte Cooper,9.377
+611,24-11-2024,Eco-Friendly Dish Sponge,Personal Care,326.98407,0.17,6,Brazil,Mirandopólis,Evelyn Hayes,31.019
+612,10-09-2022,Reusable Silicone Food Bags,Personal Care,90.98585,0.19,44,Brazil,Várzea Grande,Olivia Bennett,26.951
+613,02-08-2023,Eco-Friendly Detergent,Personal Care,222.30619,0.19,99,Brazil,Cascavel,Mia Johnson,14.873
+614,25-03-2024,Solar Garden Light,Electronics,431.13314,0.17,74,France,Dunkerque,Elijah Lee,32.199
+615,30-05-2021,Natural Deodorant Stick,Electronics,437.6812,0.18,68,Bangladesh,Netrakona,Lucas Murphy,28.17
+616,28-09-2024,Solar Lantern,Electronics,375.95859,0.18,46,Brazil,Três Coroas,Jack Brooks,42.036
+617,25-05-2021,Organic Coffee Pods,Electronics,422.90551,0.19,37,Luxembourg,Frisange,Charlotte Cooper,49.474
+618,26-10-2022,Solar Garden Light,Personal Care,41.32101,0.18,19,Brazil,Taquaritinga,Isabella Green,28.472
+619,11-04-2021,Hemp Grocery Bag,Home Essentials,340.64359,0.18,84,Brazil,Colatina,Jack Brooks,16.872
+620,08-02-2024,Bamboo Cutlery Set,Personal Care,297.01291,0.18,21,France,Montreuil,Ava Rodriguez,16.187
+621,25-09-2024,Organic Coffee Pods,Home Essentials,370.79054,0.2,39,France,Suresnes,Amelia Ward,15.288
+622,22-05-2023,Wool Dryer Balls,Home Essentials,306.96297,0.2,39,Brazil,Santo Antônio da Platina,Isabella Green,38.547
+623,18-05-2023,Energy-Efficient LED Bulb,Personal Care,15.1502,0.19,87,Brazil,Palhoça,Olivia Bennett,24.71
+624,30-06-2023,Reusable Cotton Pads,Personal Care,497.30337,0.19,81,Brazil,São José dos Pinhais,Olivia Bennett,19.972
+625,03-08-2024,Eco Yoga Mat,Personal Care,14.28789,0.2,81,Canada,Aldergrove,Liam Thompson,3.502
+626,15-10-2023,Bamboo Toothbrush,Personal Care,370.84651,0.18,32,France,Futuroscope,Aiden Hughes,49.216
+627,07-03-2022,Eco-Friendly Detergent,Electronics,210.99301,0.19,97,Egypt,Hurghada,Jack Brooks,23.647
+628,18-01-2023,Eco-Friendly Dish Sponge,Personal Care,73.00023,0.18,83,Brazil,Pedreira,Elijah Lee,14.344
+629,09-06-2024,Compostable Trash Bags,Home Essentials,128.23684,0.19,30,Brazil,Campinas,Olivia Bennett,32.892
+630,16-04-2021,Recycled Notebook,Electronics,160.11312,0.19,70,Germany,Solingen,Emma Wright,41.465
+631,26-12-2024,Recycled Paper Towels,Home Essentials,168.44158,0.18,97,Brazil,Barreirinhas,Lucas Murphy,7.576
+632,12-06-2021,Bamboo Cutlery Set,Personal Care,413.86961,0.19,45,Canada,Merritt,Amelia Ward,38.275
+633,01-07-2022,Organic Coffee Pods,Home Essentials,259.94692,0.19,35,Egypt,Madīnat Sittah Uktūbar,Mia Johnson,5.52
+634,19-11-2022,Bamboo Cutlery Set,Electronics,133.76727,0.19,65,Australia,Melbourne,Elijah Lee,30.752
+635,27-08-2023,Solar Power Bank,Home Essentials,268.79418,0.2,13,Brazil,Matão,Charlotte Cooper,9.438
+636,17-07-2023,Eco-Friendly Detergent,Home Essentials,261.34991,0.2,92,Luxembourg,Bergem,Emma Wright,21.143
+637,05-05-2024,Reusable Cotton Pads,Home Essentials,217.99469,0.2,90,Canada,Hanover,Aiden Hughes,35.394
+638,12-02-2024,Stainless Steel Water Bottle,Personal Care,297.23488,0.17,29,Brazil,Louveira,Amelia Ward,18.906
+639,21-08-2022,Eco Yoga Mat,Electronics,54.38953,0.17,39,France,Toulouse,Noah Mitchell,24.916
+640,30-01-2022,Solar Garden Light,Electronics,467.84875,0.2,88,Brazil,Cambebba,James Carter,23.519
+641,15-10-2024,Eco-Friendly Detergent,Home Essentials,329.93288,0.18,74,France,Dijon,Aiden Hughes,16.135
+642,01-07-2024,Hemp Grocery Bag,Home Essentials,325.89802,0.19,50,France,Saint-Pierre-Montlimart,Emma Wright,46.496
+643,20-03-2025,Recycled Paper Towels,Electronics,375.84645,0.2,7,Brazil,Itupiranga,Isabella Green,35.751
+644,15-10-2023,Hemp Grocery Bag,Electronics,354.38528,0.19,70,France,Paris 16,Mia Johnson,15.777
+645,16-01-2022,Reusable Silicone Food Bags,Personal Care,224.98716,0.19,100,Egypt,Ziftá,Noah Mitchell,45.92
+646,13-02-2024,Reusable Cotton Pads,Personal Care,238.50763,0.18,69,Brazil,Americana,Amelia Ward,43.333
+647,10-08-2022,Biodegradable Phone Case,Personal Care,375.74851,0.18,71,France,Grenoble,Ava Rodriguez,46.844
+648,09-05-2023,Reusable Cotton Pads,Home Essentials,82.96811,0.19,64,Brazil,Inhumas,Olivia Bennett,38.388
+649,19-02-2025,Bamboo Cutlery Set,Electronics,33.5208,0.18,5,Canada,Saint-Eustache,Ava Rodriguez,47.681
+650,07-06-2022,Refillable Cleaning Spray,Home Essentials,361.59145,0.2,27,Canada,Melita,Olivia Bennett,3.296
+651,31-07-2022,Bamboo Cutlery Set,Personal Care,430.72141,0.18,85,France,Niort,Charlotte Cooper,26.466
+652,15-03-2023,Eco-Friendly Detergent,Home Essentials,223.14947,0.17,91,France,Sélestat,Noah Mitchell,29.452
+653,24-03-2023,Bamboo Toothbrush,Electronics,186.12357,0.2,96,Brazil,Horizonte,Olivia Bennett,3.095
+654,19-02-2023,Plant-Based Shampoo Bar,Electronics,288.33131,0.2,21,Brazil,Santa Maria,James Carter,29.353
+655,02-04-2024,Organic Coffee Pods,Electronics,116.29288,0.19,70,Brazil,Vitória do Mearim,Liam Thompson,22.236
+656,08-06-2023,Beeswax Food Wraps,Home Essentials,489.99757,0.18,33,Brazil,Araçoiaba da Serra,Jack Brooks,11.952
+657,14-11-2023,Refillable Cleaning Spray,Home Essentials,252.64575,0.17,73,France,Toulon,Lucas Murphy,2.425
+658,15-02-2023,Eco-Friendly Detergent,Electronics,330.60155,0.17,43,France,Brest,Amelia Ward,29.652
+659,20-10-2024,Solar Power Bank,Personal Care,227.39761,0.2,70,Canada,Sainte-Anne-des-Plaines,Benjamin Scott,14.983
+660,11-06-2021,Organic Coffee Pods,Electronics,19.85609,0.19,7,Brazil,Campos Novos,Charlotte Cooper,49.273
+661,08-09-2022,Organic Coffee Pods,Electronics,175.15364,0.19,3,France,Méru,Elijah Lee,47.659
+662,31-01-2023,Recycled Notebook,Home Essentials,216.79019,0.18,51,France,Grenoble,Harper Morris,43.738
+663,21-05-2023,Recycled Notebook,Personal Care,140.27591,0.17,21,France,Cergy-Pontoise,Amelia Ward,21.96
+664,25-05-2024,Hemp Grocery Bag,Home Essentials,35.58668,0.18,95,France,Toulouse,Aiden Hughes,10.87
+665,29-11-2022,Energy-Efficient LED Bulb,Electronics,56.07668,0.18,95,Egypt,Tanda,Jack Brooks,38.491
+666,30-07-2021,Eco Yoga Mat,Electronics,257.21132,0.18,15,Brazil,Piraju,Amelia Ward,6.855
+667,21-07-2023,Solar Power Bank,Personal Care,10.71651,0.17,98,France,Niort,Evelyn Hayes,9.56
+668,20-12-2024,Energy-Efficient LED Bulb,Personal Care,402.64921,0.2,72,Brazil,Fernando de Noronha (Distrito Estadual),Liam Thompson,40.082
+669,02-04-2022,Eco-Friendly Detergent,Electronics,28.29556,0.19,21,Brazil,Solânea,Olivia Bennett,39.706
+670,08-11-2023,Organic Cotton T-Shirt,Personal Care,112.3488,0.19,78,Brazil,Campina Grande do Sul,James Carter,5.051
+671,26-06-2022,Refillable Cleaning Spray,Personal Care,414.69219,0.18,15,France,Saint-Quentin-en-Yvelines,Isabella Green,6.523
+672,17-09-2023,Solar Lantern,Electronics,100.36613,0.18,70,Brazil,Barra Mansa,Henry Simmons,14
+673,24-11-2021,Bamboo Cutlery Set,Electronics,41.064,0.19,84,Canada,Sainte-Agathe-des-Monts,Liam Thompson,20.304
+674,26-03-2025,Recycled Notebook,Electronics,350.11208,0.18,27,Brazil,Costeira do Pirajubae,Henry Simmons,32.333
+675,18-11-2023,Eco-Friendly Dish Sponge,Personal Care,166.65289,0.19,52,Brazil,Santa Maria da Vitória,Aiden Hughes,9.866
+676,05-01-2025,Refillable Cleaning Spray,Electronics,304.57338,0.18,48,Brazil,Buritis,Jack Brooks,11.333
+677,20-12-2022,Reusable Cotton Pads,Electronics,218.25279,0.19,60,Netherlands,Dordrecht,Jack Brooks,30.448
+678,23-07-2024,Biodegradable Phone Case,Home Essentials,258.10659,0.18,4,Brazil,Canoas,Harper Morris,17.239
+679,28-09-2022,Eco Yoga Mat,Personal Care,366.5987,0.17,44,France,Aix-en-Provence,Mia Johnson,44.513
+680,15-04-2022,Natural Deodorant Stick,Personal Care,356.36903,0.17,79,Brazil,Monte Carmelo,Charlotte Cooper,39.602
+681,18-09-2023,Energy-Efficient LED Bulb,Home Essentials,347.56376,0.17,9,Brazil,Palhoça,Elijah Lee,2.978
+682,04-09-2023,Compostable Trash Bags,Electronics,339.061,0.19,50,Brazil,São Miguel do Araguaia,Isabella Green,25.638
+683,18-02-2025,Solar Power Bank,Home Essentials,143.57823,0.18,17,Canada,Amos,Amelia Ward,18.576
+684,17-08-2023,Eco-Friendly Detergent,Electronics,362.85307,0.18,81,France,Lyon,Amelia Ward,18.812
+685,02-11-2022,Recycled Paper Towels,Electronics,136.81639,0.18,66,Brazil,Osvaldo Cruz,Aiden Hughes,38.176
+686,21-03-2023,Solar Lantern,Home Essentials,391.73217,0.2,1,Brazil,Cupira,Ava Rodriguez,13.226
+687,01-06-2022,Stainless Steel Water Bottle,Home Essentials,291.85299,0.2,59,France,Cestas,Emma Wright,46.862
+688,31-08-2021,Stainless Steel Water Bottle,Electronics,84.47065,0.2,81,Brazil,Inhambupe,Sophia Adams,30.291
+689,04-12-2024,Solar Lantern,Electronics,226.93049,0.19,43,Brazil,Jundiaí,Henry Simmons,25.026
+690,15-01-2024,Reusable Silicone Food Bags,Home Essentials,240.73771,0.18,17,France,Paris La Défense,Noah Mitchell,37.977
+691,24-10-2024,Reusable Cotton Pads,Electronics,293.3545,0.18,13,Brazil,Santos Dumont,Amelia Ward,8.455
+692,22-03-2024,Bamboo Toothbrush,Home Essentials,61.45489,0.18,79,France,Lyon,Lucas Murphy,40.51
+693,24-10-2023,Reusable Silicone Food Bags,Electronics,202.32197,0.2,17,Brazil,Queimados,Henry Simmons,42.312
+694,04-03-2022,Solar Power Bank,Home Essentials,467.16841,0.19,29,France,Millau,Mia Johnson,32.063
+695,17-09-2024,Compostable Trash Bags,Home Essentials,427.49986,0.2,33,Bangladesh,Jamālpur,Charlotte Cooper,9.895
+696,12-07-2024,Organic Coffee Pods,Home Essentials,65.87954,0.19,35,Germany,Köln,Liam Thompson,31.997
+697,18-12-2021,Eco Yoga Mat,Personal Care,134.5966,0.2,56,Germany,Hamburg,Aiden Hughes,16.392
+698,12-07-2022,Beeswax Food Wraps,Electronics,468.49346,0.2,10,France,Suresnes,Liam Thompson,39.202
+699,07-04-2021,Zero-Waste Starter Kit,Personal Care,284.3616,0.19,16,Canada,Havre-Saint-Pierre,Ava Rodriguez,20.81
+700,25-05-2022,Eco-Friendly Detergent,Electronics,115.27865,0.19,61,Brazil,Rio Pardo,Daniel Kelly,29.649
+701,21-02-2024,Solar Garden Light,Electronics,257.19537,0.18,17,Canada,Hudson,Harper Morris,22.84
+702,23-11-2024,Beeswax Food Wraps,Electronics,276.03613,0.17,92,Brazil,Santana do Livramento,Sophia Adams,9.526
+703,08-09-2024,Solar Garden Light,Personal Care,238.96813,0.19,97,Canada,Nipawin,Harper Morris,42.066
+704,30-06-2021,Refillable Cleaning Spray,Home Essentials,328.72204,0.18,24,Brazil,Passo Fundo,Charlotte Cooper,31.17
+705,27-02-2024,Organic Cotton T-Shirt,Electronics,202.09393,0.2,28,Brazil,Conselheiro Lafaiete,Noah Mitchell,20.628
+706,06-01-2024,Zero-Waste Starter Kit,Electronics,226.43563,0.19,55,France,Lyon,Henry Simmons,45.514
+707,01-09-2021,Refillable Cleaning Spray,Home Essentials,311.68,0.19,83,Brazil,Riachão do Jacuípe,Olivia Bennett,7.725
+708,04-12-2023,Eco-Friendly Dish Sponge,Personal Care,177.7973,0.19,15,France,Compiègne,Amelia Ward,46.611
+709,10-03-2023,Stainless Steel Water Bottle,Electronics,370.81948,0.17,95,France,Reims,Liam Thompson,29.168
+710,29-12-2022,Bamboo Cutlery Set,Electronics,98.46719,0.18,83,Brazil,Jaguariúna,Sophia Adams,41.308
+711,11-06-2024,Solar Power Bank,Home Essentials,28.42776,0.18,40,Luxembourg,Diekirch,Lucas Murphy,3.149
+712,17-12-2021,Plant-Based Shampoo Bar,Home Essentials,20.16503,0.18,9,Brazil,Bariri,Olivia Bennett,17.732
+713,09-11-2023,Reusable Silicone Food Bags,Electronics,459.1515,0.18,56,Canada,Saint Andrews,Jack Brooks,48.772
+714,21-12-2024,Solar Power Bank,Electronics,417.60653,0.18,25,Brazil,Lagoa Vermelha,Harper Morris,39.495
+715,20-11-2024,Solar Garden Light,Personal Care,148.89306,0.18,94,France,Aix-en-Provence,Emma Wright,17.84
+716,15-10-2023,Solar Power Bank,Personal Care,284.64154,0.19,16,Egypt,Abnūb,Charlotte Cooper,31.495
+717,03-06-2023,Solar Lantern,Electronics,455.4824,0.18,86,France,Chambéry,Amelia Ward,13.222
+718,15-08-2022,Wool Dryer Balls,Home Essentials,129.78533,0.18,48,France,Le Havre,Liam Thompson,3.234
+719,06-02-2024,Beeswax Food Wraps,Home Essentials,261.8783,0.18,77,Brazil,Ceará Mirim,Isabella Green,4.674
+720,09-09-2022,Compostable Trash Bags,Home Essentials,323.72095,0.2,51,Brazil,Cambuí,Liam Thompson,15.071
+721,21-01-2025,Bamboo Toothbrush,Personal Care,437.00274,0.18,60,Brazil,Sarzedo,Aiden Hughes,25.187
+722,06-12-2024,Organic Cotton T-Shirt,Home Essentials,468.83218,0.18,86,Netherlands,Amsterdam Nieuw West,Benjamin Scott,15.422
+723,16-09-2022,Biodegradable Phone Case,Personal Care,260.66147,0.2,52,Brazil,Escada,Olivia Bennett,27.882
+724,18-09-2022,Beeswax Food Wraps,Home Essentials,374.17844,0.18,71,Brazil,Lajedo,Sophia Adams,18.996
+725,27-04-2021,Hemp Grocery Bag,Electronics,460.68823,0.19,38,Canada,Sainte-Marthe-sur-le-Lac,Sophia Adams,1.012
+726,02-11-2024,Organic Coffee Pods,Electronics,441.17091,0.18,92,Germany,Berlin,Evelyn Hayes,10.279
+727,13-06-2021,Biodegradable Phone Case,Electronics,486.90674,0.2,1,France,Nancy,Olivia Bennett,12.32
+728,31-01-2025,Organic Cotton T-Shirt,Personal Care,457.76771,0.19,63,Brazil,Franco da Rocha,James Carter,23.424
+729,25-11-2024,Beeswax Food Wraps,Home Essentials,127.46049,0.18,82,France,Paris 12,Sophia Adams,22.687
+730,27-04-2023,Eco-Friendly Detergent,Home Essentials,483.56868,0.18,64,Brazil,Tapes,Mia Johnson,29.451
+731,16-02-2022,Solar Power Bank,Home Essentials,111.23201,0.19,67,France,Dijon,Aiden Hughes,36.976
+732,28-09-2022,Wool Dryer Balls,Electronics,373.03456,0.17,96,France,Labège,Jack Brooks,37.027
+733,17-07-2021,Solar Lantern,Electronics,150.25979,0.17,90,Brazil,Pato Branco,Daniel Kelly,7.075
+734,09-04-2021,Stainless Steel Water Bottle,Personal Care,85.79715,0.17,71,France,Bordeaux,Henry Simmons,20.628
+735,08-05-2024,Recycled Notebook,Personal Care,241.91546,0.19,12,Brazil,Gurupi,Aiden Hughes,15.543
+736,14-01-2024,Organic Coffee Pods,Personal Care,476.59105,0.19,87,Netherlands,Waalwijk,Amelia Ward,9.116
+737,15-01-2022,Recycled Notebook,Electronics,59.79679,0.19,44,Brazil,Cuiabá,Henry Simmons,47.389
+738,27-08-2021,Organic Coffee Pods,Home Essentials,8.51246,0.18,32,Brazil,Sousa,Liam Thompson,14.913
+739,10-12-2022,Compostable Trash Bags,Personal Care,195.03656,0.18,84,Brazil,Maragogipe,Mia Johnson,35.012
+740,25-04-2022,Energy-Efficient LED Bulb,Electronics,108.71937,0.19,73,France,Brignoles,Lucas Murphy,37.442
+741,12-09-2022,Solar Lantern,Home Essentials,478.32767,0.2,52,Brazil,Irecê,Sophia Adams,30.308
+742,21-10-2024,Biodegradable Phone Case,Home Essentials,49.88658,0.18,50,Brazil,Brumadinho,Aiden Hughes,12.519
+743,09-08-2024,Wool Dryer Balls,Home Essentials,77.65836,0.17,60,Brazil,Viçosa,Jack Brooks,22.609
+744,21-10-2023,Energy-Efficient LED Bulb,Home Essentials,75.65288,0.2,24,Brazil,Quatro Barras,Noah Mitchell,45.869
+745,28-12-2023,Biodegradable Phone Case,Personal Care,172.46239,0.17,55,France,Caen,James Carter,40.819
+746,08-02-2024,Bamboo Cutlery Set,Home Essentials,29.89999,0.18,13,Brazil,Itapemirim,Evelyn Hayes,11.388
+747,15-08-2023,Solar Power Bank,Home Essentials,37.70763,0.19,43,Germany,Hamburg Sankt Pauli,Charlotte Cooper,46.047
+748,23-07-2024,Beeswax Food Wraps,Home Essentials,458.35528,0.19,70,Netherlands,Hellevoetsluis,Aiden Hughes,2.596
+749,05-08-2022,Reusable Cotton Pads,Personal Care,167.63779,0.19,94,France,Marne-la-Vallée,Daniel Kelly,40.142
+750,22-08-2023,Bamboo Toothbrush,Home Essentials,38.6897,0.2,25,France,Tours,Elijah Lee,33.846
+751,08-06-2023,Recycled Paper Towels,Personal Care,178.41857,0.18,31,Egypt,Kafr ash Shaykh,Liam Thompson,30.61
+752,07-09-2023,Solar Garden Light,Personal Care,282.78563,0.17,31,Brazil,Altos,Isabella Green,46.266
+753,26-06-2023,Beeswax Food Wraps,Home Essentials,281.08897,0.19,88,Brazil,Goiatuba,Henry Simmons,34.292
+754,23-06-2023,Bamboo Cutlery Set,Home Essentials,246.58474,0.2,24,Brazil,Araçoiaba da Serra,Mia Johnson,11.953
+755,04-01-2023,Compostable Trash Bags,Personal Care,125.21216,0.19,3,France,Blois,Amelia Ward,1.144
+756,02-09-2022,Eco-Friendly Detergent,Personal Care,43.03139,0.19,74,Brazil,Fonte Boa,Amelia Ward,8.683
+757,18-11-2022,Zero-Waste Starter Kit,Home Essentials,28.28366,0.19,96,Netherlands,Sneek,Jack Brooks,33.303
+758,15-03-2025,Reusable Silicone Food Bags,Electronics,117.54235,0.18,21,Brazil,Araras,Elijah Lee,41.284
+759,16-06-2022,Natural Deodorant Stick,Electronics,149.38191,0.19,53,Bangladesh,Shāhzādpur,Sophia Adams,9.62
+760,18-02-2023,Solar Power Bank,Home Essentials,464.46698,0.17,5,Brazil,Aguaí,Noah Mitchell,37.824
+761,13-12-2024,Reusable Cotton Pads,Home Essentials,486.04529,0.2,61,Canada,Saint-Ambroise,Evelyn Hayes,29.42
+762,20-05-2024,Reusable Cotton Pads,Personal Care,74.45819,0.2,59,Brazil,Itororó,Amelia Ward,48.779
+763,24-04-2021,Wool Dryer Balls,Personal Care,18.59258,0.19,44,Germany,Berlin,Charlotte Cooper,48.322
+764,17-08-2023,Refillable Cleaning Spray,Electronics,35.82095,0.17,6,France,Colmar,Daniel Kelly,31.476
+765,22-02-2024,Plant-Based Shampoo Bar,Electronics,356.28665,0.19,89,Germany,Berlin,Sophia Adams,32.664
+766,06-09-2023,Organic Coffee Pods,Home Essentials,15.93251,0.18,91,Brazil,Rio Grande,Olivia Bennett,40.226
+767,04-11-2021,Eco Yoga Mat,Electronics,451.30726,0.2,100,Brazil,Farroupilha,Henry Simmons,30.792
+768,10-09-2022,Plant-Based Shampoo Bar,Electronics,495.34181,0.17,7,Brazil,Porto Velho,Henry Simmons,42.195
+769,11-08-2023,Hemp Grocery Bag,Personal Care,325.08644,0.19,96,Luxembourg,Larochette,Noah Mitchell,8.791
+770,12-01-2022,Natural Deodorant Stick,Personal Care,148.57218,0.17,39,Brazil,Maracanaú,Evelyn Hayes,8.914
+771,01-12-2023,Organic Cotton T-Shirt,Electronics,268.04156,0.18,26,Brazil,Canavieiras,Mia Johnson,13.991
+772,21-05-2023,Organic Cotton T-Shirt,Electronics,30.26612,0.18,64,Brazil,Presidente Epitácio,Charlotte Cooper,46.79
+773,21-07-2024,Eco Yoga Mat,Home Essentials,458.47028,0.18,95,Egypt,Aswan,Henry Simmons,12.479
+774,02-12-2024,Solar Garden Light,Home Essentials,130.09365,0.19,42,Luxembourg,Mondorf-les-Bains,Emma Wright,46.264
+775,07-09-2022,Eco Yoga Mat,Personal Care,103.2372,0.19,83,France,Pessac,Amelia Ward,16.913
+776,30-05-2021,Eco-Friendly Detergent,Personal Care,103.10417,0.19,46,Brazil,Tarauacá,Jack Brooks,25.543
+777,02-06-2024,Recycled Notebook,Personal Care,112.56073,0.2,10,Egypt,Damanhūr,Liam Thompson,28.766
+778,06-12-2022,Biodegradable Phone Case,Personal Care,434.15158,0.2,27,France,Baume-les-Dames,Aiden Hughes,8.824
+779,19-12-2024,Eco-Friendly Dish Sponge,Electronics,78.3139,0.19,80,Germany,Würzburg,Noah Mitchell,35.398
+780,18-05-2023,Wool Dryer Balls,Personal Care,311.60879,0.19,16,Brazil,Birigui,Aiden Hughes,39.762
+781,27-11-2021,Solar Lantern,Personal Care,15.37717,0.19,5,Brazil,Não Me Toque,Sophia Adams,2.408
+782,23-07-2021,Recycled Notebook,Electronics,15.18945,0.2,50,France,Montbrison,Noah Mitchell,48.744
+783,21-07-2021,Reusable Silicone Food Bags,Electronics,410.94922,0.19,84,Canada,Irricana,Henry Simmons,8.449
+784,26-05-2023,Organic Cotton T-Shirt,Personal Care,251.32223,0.19,81,France,Issoire,Daniel Kelly,4.218
+785,04-05-2022,Solar Garden Light,Electronics,64.65149,0.2,72,Canada,Sparwood,Isabella Green,1.867
+786,26-03-2024,Recycled Notebook,Electronics,89.56443,0.18,97,Germany,Hamburg,James Carter,28.099
+787,02-08-2024,Bamboo Toothbrush,Home Essentials,251.0823,0.18,52,Germany,München,Jack Brooks,22.377
+788,01-11-2021,Organic Cotton T-Shirt,Personal Care,267.97435,0.2,67,Canada,Fruitvale,Ava Rodriguez,3.12
+789,02-03-2024,Bamboo Cutlery Set,Personal Care,388.2185,0.17,11,France,Juvisy-sur-Orge,Mia Johnson,27.867
+790,02-08-2021,Reusable Silicone Food Bags,Home Essentials,97.72469,0.2,86,Brazil,Nova Iguaçu,Aiden Hughes,45.215
+791,09-04-2023,Eco-Friendly Dish Sponge,Personal Care,300.84922,0.19,51,France,Saint-Quentin-Fallavier,Ava Rodriguez,40.849
+792,26-07-2024,Reusable Silicone Food Bags,Home Essentials,438.41883,0.18,70,France,Paris 08,Elijah Lee,38.706
+793,18-06-2023,Biodegradable Phone Case,Personal Care,324.12936,0.19,11,Canada,Farnham,Olivia Bennett,34.053
+794,30-09-2024,Recycled Paper Towels,Home Essentials,198.60922,0.19,91,Germany,München,Emma Wright,21.99
+795,09-12-2023,Eco-Friendly Dish Sponge,Electronics,433.40302,0.18,8,Germany,Stuttgart,Henry Simmons,3.637
+796,01-02-2024,Energy-Efficient LED Bulb,Electronics,213.11933,0.2,38,Brazil,Osvaldo Cruz,Daniel Kelly,10.358
+797,28-01-2025,Biodegradable Phone Case,Home Essentials,181.73177,0.2,40,Brazil,Santo André,Noah Mitchell,13.834
+798,25-07-2022,Zero-Waste Starter Kit,Home Essentials,198.80816,0.19,68,Netherlands,Lelystad,Elijah Lee,12.773
+799,06-03-2025,Plant-Based Shampoo Bar,Home Essentials,413.3575,0.19,89,Luxembourg,Pétange,Daniel Kelly,28.069
+800,27-10-2022,Eco Yoga Mat,Personal Care,99.49745,0.18,25,France,Bastia,Amelia Ward,28.231
+801,20-12-2022,Hemp Grocery Bag,Personal Care,80.07696,0.17,31,France,Rouen,Sophia Adams,29.187
+802,26-03-2024,Organic Cotton T-Shirt,Home Essentials,344.53203,0.18,43,Brazil,Itapira,Evelyn Hayes,20.223
+803,22-04-2024,Solar Lantern,Home Essentials,389.83889,0.2,63,Canada,North Battleford,Henry Simmons,44.901
+804,02-01-2025,Reusable Cotton Pads,Electronics,123.93748,0.17,80,France,Mantes-la-Jolie,Isabella Green,10.576
+805,04-08-2021,Natural Deodorant Stick,Personal Care,125.70423,0.19,79,Canada,Kugluktuk,Liam Thompson,25.764
+806,18-05-2024,Organic Cotton T-Shirt,Electronics,466.26825,0.18,96,France,Orléans,Jack Brooks,45.592
+807,11-08-2024,Solar Garden Light,Personal Care,263.23114,0.18,42,France,Laval,Elijah Lee,14.43
+808,16-02-2025,Wool Dryer Balls,Electronics,28.01143,0.19,57,Brazil,Vilhena,Evelyn Hayes,35.368
+809,16-10-2023,Bamboo Cutlery Set,Electronics,15.42074,0.19,74,France,Montpellier,James Carter,27.752
+810,08-09-2021,Compostable Trash Bags,Electronics,465.92611,0.17,99,Canada,Marathon,Elijah Lee,30.611
+811,10-06-2022,Biodegradable Phone Case,Home Essentials,135.49222,0.19,13,France,Levallois-Perret,Benjamin Scott,43.781
+812,22-11-2021,Eco-Friendly Detergent,Home Essentials,432.65563,0.19,79,France,Montceau-les-Mines,Ava Rodriguez,34.662
+813,11-08-2022,Eco Yoga Mat,Home Essentials,326.33325,0.2,67,Brazil,Itajuípe,Emma Wright,45.903
+814,10-08-2023,Eco Yoga Mat,Personal Care,425.40624,0.18,26,Brazil,Caçador,Liam Thompson,28.869
+815,28-02-2025,Hemp Grocery Bag,Electronics,293.18761,0.18,74,Australia,Launceston,Isabella Green,45.477
+816,24-10-2022,Organic Coffee Pods,Home Essentials,164.45118,0.18,78,Brazil,Limoeiro do Ajuru,Liam Thompson,9.485
+817,30-03-2022,Plant-Based Shampoo Bar,Personal Care,121.50883,0.18,79,Brazil,Blumenau,Lucas Murphy,1.448
+818,28-01-2023,Organic Cotton T-Shirt,Electronics,472.31882,0.18,33,France,Orléans,Liam Thompson,49.38
+819,15-03-2022,Biodegradable Phone Case,Home Essentials,345.47199,0.18,10,Brazil,Indaiatuba,Henry Simmons,4.509
+820,06-01-2022,Reusable Silicone Food Bags,Electronics,166.45149,0.2,56,Brazil,Iúna,Sophia Adams,9.302
+821,10-03-2024,Reusable Cotton Pads,Electronics,15.36117,0.18,100,Brazil,Marataizes,Benjamin Scott,30.385
+822,07-10-2022,Eco-Friendly Dish Sponge,Personal Care,252.74289,0.19,6,Brazil,Araripina,Aiden Hughes,38.984
+823,02-06-2024,Eco-Friendly Dish Sponge,Electronics,381.70643,0.17,52,Canada,Toronto,Evelyn Hayes,24.536
+824,12-03-2023,Bamboo Cutlery Set,Electronics,490.85277,0.2,22,Brazil,Iperó,Henry Simmons,36.18
+825,23-12-2023,Compostable Trash Bags,Home Essentials,254.43514,0.19,24,Canada,Killarney,Liam Thompson,41.471
+826,15-06-2024,Plant-Based Shampoo Bar,Electronics,438.92792,0.19,81,Canada,Saint Andrews,Harper Morris,9.68
+827,27-07-2023,Stainless Steel Water Bottle,Personal Care,9.68296,0.17,30,France,Créteil,Henry Simmons,14.5
+828,06-09-2024,Eco Yoga Mat,Home Essentials,87.45005,0.19,39,France,Melun,Sophia Adams,39.239
+829,04-07-2021,Bamboo Toothbrush,Personal Care,494.82522,0.2,56,Brazil,Buriti Alegre,Benjamin Scott,30.263
+830,17-06-2024,Biodegradable Phone Case,Home Essentials,13.85378,0.2,82,France,Paris 08,Noah Mitchell,17.215
+831,22-09-2021,Solar Lantern,Home Essentials,497.54991,0.18,77,Canada,Kamloops,Mia Johnson,17.812
+832,03-02-2025,Energy-Efficient LED Bulb,Home Essentials,336.91979,0.2,73,Brazil,Moreno,Charlotte Cooper,46.209
+833,20-11-2024,Energy-Efficient LED Bulb,Electronics,149.64334,0.19,89,Australia,Sydney,Elijah Lee,14.844
+834,18-06-2023,Solar Power Bank,Personal Care,78.006,0.18,58,France,Soisy-sous-Montmorency,Evelyn Hayes,7.734
+835,11-03-2022,Wool Dryer Balls,Personal Care,282.08692,0.18,8,Brazil,Bebedouro,Sophia Adams,40.608
+836,21-06-2021,Eco-Friendly Dish Sponge,Home Essentials,431.8447,0.17,82,France,Houilles,Mia Johnson,45.913
+837,06-06-2023,Zero-Waste Starter Kit,Home Essentials,11.56415,0.17,5,Germany,Berlin,Amelia Ward,49.14
+838,12-04-2022,Recycled Paper Towels,Personal Care,160.90399,0.19,87,Canada,Altona,Mia Johnson,12.369
+839,19-05-2022,Wool Dryer Balls,Personal Care,397.48854,0.18,39,Denmark,Frederiksberg,Henry Simmons,15.57
+840,22-08-2021,Natural Deodorant Stick,Electronics,59.25769,0.18,47,Brazil,São Mateus do Maranhão,Isabella Green,2.152
+841,21-12-2022,Bamboo Cutlery Set,Home Essentials,238.26425,0.19,32,Canada,Summerside,Daniel Kelly,8.109
+842,29-05-2024,Eco-Friendly Detergent,Electronics,272.70554,0.19,85,Brazil,Mauá,Evelyn Hayes,2.761
+843,26-12-2021,Beeswax Food Wraps,Home Essentials,396.12402,0.18,7,Brazil,São Francisco do Sul,James Carter,31.633
+844,29-07-2022,Stainless Steel Water Bottle,Personal Care,111.73707,0.18,8,Canada,Penticton,Ava Rodriguez,33.441
+845,27-08-2022,Reusable Cotton Pads,Home Essentials,92.30437,0.2,68,Canada,Maple Ridge,James Carter,1.872
+846,09-07-2022,Organic Cotton T-Shirt,Personal Care,258.67953,0.17,70,Brazil,Araruama,Mia Johnson,26.322
+847,18-10-2021,Compostable Trash Bags,Personal Care,426.38147,0.18,2,Bangladesh,Rājshāhi,Harper Morris,25.373
+848,22-10-2022,Wool Dryer Balls,Personal Care,422.4685,0.19,26,France,Maisons-Laffitte,Henry Simmons,5.739
+849,12-11-2023,Eco-Friendly Detergent,Electronics,11.95938,0.2,70,Germany,Freiburg im Breisgau,Isabella Green,22.293
+850,29-03-2023,Zero-Waste Starter Kit,Electronics,311.74045,0.19,57,Canada,Maple Creek,Charlotte Cooper,45.662
+851,01-06-2022,Reusable Silicone Food Bags,Home Essentials,313.97459,0.2,61,France,Beauvais,Olivia Bennett,28.466
+852,09-01-2025,Eco-Friendly Dish Sponge,Personal Care,495.60302,0.18,84,France,Port-de-Bouc,Liam Thompson,19.624
+853,07-04-2024,Compostable Trash Bags,Home Essentials,205.08578,0.2,27,France,Paris 20,James Carter,12.847
+854,03-01-2022,Plant-Based Shampoo Bar,Home Essentials,496.88718,0.19,86,France,Cannes,Daniel Kelly,33.962
+855,04-11-2022,Solar Garden Light,Home Essentials,329.77469,0.19,72,Netherlands,Houten,James Carter,17.038
+856,11-09-2021,Energy-Efficient LED Bulb,Electronics,477.23529,0.17,84,France,Arras,Noah Mitchell,33.396
+857,29-08-2024,Recycled Paper Towels,Personal Care,147.20262,0.18,60,France,Rungis,Charlotte Cooper,27.49
+858,03-02-2023,Solar Garden Light,Electronics,306.90317,0.19,4,Brazil,Conceição do Coité,Isabella Green,29.502
+859,25-05-2021,Natural Deodorant Stick,Personal Care,185.66235,0.18,76,Brazil,Patrocínio,Charlotte Cooper,45.543
+860,28-09-2023,Plant-Based Shampoo Bar,Electronics,194.53345,0.18,33,Brazil,Afogados da Ingazeira,Benjamin Scott,41.992
+861,11-05-2022,Stainless Steel Water Bottle,Home Essentials,100.97405,0.18,41,Brazil,Campo Belo,Liam Thompson,41.868
+862,12-03-2024,Natural Deodorant Stick,Home Essentials,60.32677,0.18,9,Canada,Smoky Lake,Mia Johnson,17.145
+863,06-12-2024,Eco-Friendly Detergent,Personal Care,325.44185,0.17,94,France,La Chapelle-sur-Erdre,Noah Mitchell,4.844
+864,07-06-2024,Beeswax Food Wraps,Personal Care,176.88045,0.19,88,Brazil,Paraguaçu,Sophia Adams,48.435
+865,17-04-2023,Solar Power Bank,Electronics,36.10752,0.18,62,Brazil,Itabaiana,Noah Mitchell,3.603
+866,02-12-2021,Bamboo Toothbrush,Home Essentials,490.14448,0.19,27,France,La Talaudière,Daniel Kelly,25.981
+867,25-01-2022,Plant-Based Shampoo Bar,Home Essentials,131.81112,0.19,23,Brazil,Cruzeiro,Ava Rodriguez,40.724
+868,24-02-2024,Solar Lantern,Personal Care,266.60625,0.2,70,France,Paris La Défense,Mia Johnson,16.946
+869,15-11-2023,Eco-Friendly Detergent,Home Essentials,268.0264,0.18,63,Canada,Warwick,Sophia Adams,3.398
+870,08-07-2022,Eco-Friendly Dish Sponge,Personal Care,26.14502,0.2,20,Germany,Hamburg Sankt Pauli,Aiden Hughes,46.131
+871,09-01-2024,Stainless Steel Water Bottle,Electronics,196.85006,0.19,81,Canada,Ajax,Benjamin Scott,24.444
+872,31-05-2022,Energy-Efficient LED Bulb,Electronics,233.42686,0.19,92,Brazil,Vitória de Santo Antão,Henry Simmons,15.549
+873,23-11-2021,Hemp Grocery Bag,Personal Care,60.98563,0.18,69,France,Cluses,Ava Rodriguez,2.395
+874,24-06-2022,Eco-Friendly Dish Sponge,Electronics,86.50492,0.2,2,Netherlands,Tiel,Sophia Adams,35.118
+875,20-11-2024,Natural Deodorant Stick,Home Essentials,360.11145,0.18,71,France,Paris La Défense,Evelyn Hayes,20.003
+876,19-11-2023,Energy-Efficient LED Bulb,Home Essentials,354.52547,0.17,84,Canada,Kitimat,Harper Morris,48.987
+877,08-04-2022,Refillable Cleaning Spray,Electronics,104.86412,0.18,10,France,Mont-de-Marsan,Olivia Bennett,42.085
+878,07-11-2023,Bamboo Cutlery Set,Home Essentials,112.91287,0.17,100,Germany,Augsburg,Amelia Ward,16.996
+879,28-05-2023,Solar Lantern,Electronics,26.82859,0.18,52,Germany,Bochum,Daniel Kelly,33.422
+880,14-01-2024,Eco-Friendly Detergent,Electronics,29.06629,0.18,19,Brazil,Paragominas,Jack Brooks,3.308
+881,29-11-2022,Solar Garden Light,Home Essentials,158.09717,0.2,24,Brazil,Carlos Barbosa,Lucas Murphy,12.616
+882,17-08-2024,Energy-Efficient LED Bulb,Home Essentials,88.06303,0.17,98,Brazil,Piuí,Liam Thompson,15.199
+883,14-10-2023,Solar Lantern,Home Essentials,185.11922,0.19,9,Netherlands,Apeldoorn,Lucas Murphy,33.573
+884,07-12-2023,Bamboo Cutlery Set,Electronics,427.1063,0.19,9,Brazil,Piracanjuba,Noah Mitchell,15.067
+885,25-04-2022,Recycled Paper Towels,Personal Care,465.3445,0.18,48,Brazil,Pindamonhangaba,Benjamin Scott,7.133
+886,26-06-2023,Solar Lantern,Home Essentials,225.48511,0.19,96,Brazil,Três Coroas,Isabella Green,21.894
+887,29-04-2021,Wool Dryer Balls,Home Essentials,135.32885,0.18,81,France,Quimper,Sophia Adams,37.416
+888,27-09-2021,Organic Coffee Pods,Electronics,371.50071,0.19,51,Brazil,Rio de Janeiro,Harper Morris,16.202
+889,17-08-2023,Solar Lantern,Home Essentials,293.45861,0.19,53,Brazil,Santa Cecília,Liam Thompson,9.438
+890,13-01-2022,Compostable Trash Bags,Electronics,205.91025,0.2,30,France,Béziers,Sophia Adams,33.424
+891,10-01-2025,Eco-Friendly Dish Sponge,Home Essentials,253.64377,0.19,42,Canada,Les Cèdres,Benjamin Scott,27.999
+892,09-11-2023,Solar Lantern,Home Essentials,343.01973,0.19,4,Egypt,Būsh,Elijah Lee,45.611
+893,20-10-2024,Compostable Trash Bags,Electronics,193.94144,0.19,23,Brazil,Vitória de Santo Antão,James Carter,10.422
+894,20-03-2023,Eco-Friendly Dish Sponge,Electronics,53.78144,0.19,88,France,Creil,Benjamin Scott,32.052
+895,16-06-2021,Recycled Paper Towels,Home Essentials,159.82883,0.18,100,France,Libourne,Daniel Kelly,21.178
+896,04-12-2023,Wool Dryer Balls,Home Essentials,472.67903,0.2,53,France,Paris 08,James Carter,20.454
+897,08-07-2023,Organic Coffee Pods,Personal Care,73.6822,0.18,9,Brazil,Rio Formoso,Olivia Bennett,14.294
+898,04-02-2022,Wool Dryer Balls,Personal Care,75.06341,0.18,70,France,Mulhouse,Ava Rodriguez,7.39
+899,08-04-2023,Solar Power Bank,Home Essentials,174.27516,0.17,43,Brazil,Quatro Barras,Emma Wright,4.972
+900,26-12-2023,Compostable Trash Bags,Electronics,270.70279,0.2,82,Bangladesh,Maulavi Bāzār,Henry Simmons,15.873
+901,15-04-2024,Beeswax Food Wraps,Electronics,26.34365,0.2,28,Brazil,Bebedouro,Sophia Adams,14.76
+902,06-04-2024,Hemp Grocery Bag,Electronics,188.21483,0.2,58,France,Juvisy-sur-Orge,Ava Rodriguez,40.199
+903,29-06-2024,Bamboo Cutlery Set,Electronics,378.90313,0.19,36,Canada,Greater Napanee,Henry Simmons,25.364
+904,05-10-2024,Beeswax Food Wraps,Personal Care,433.25171,0.2,77,Brazil,São Mateus do Maranhão,Ava Rodriguez,4.726
+905,28-11-2024,Reusable Cotton Pads,Electronics,349.8831,0.19,91,Germany,Chemnitz,Ava Rodriguez,25.103
+906,05-08-2022,Organic Coffee Pods,Personal Care,184.00546,0.17,63,Brazil,Alvarães,Aiden Hughes,26.591
+907,15-04-2021,Hemp Grocery Bag,Personal Care,460.24124,0.19,37,Luxembourg,Reckange-sur-Mess,Isabella Green,15.089
+908,20-07-2023,Eco-Friendly Dish Sponge,Personal Care,252.09538,0.17,16,France,Toulouse,Ava Rodriguez,46.112
+909,26-12-2023,Zero-Waste Starter Kit,Home Essentials,300.5044,0.18,18,Canada,Niagara Falls,Emma Wright,25.428
+910,31-12-2021,Bamboo Cutlery Set,Electronics,150.85529,0.2,77,France,Paris 01,Liam Thompson,45.661
+911,12-01-2023,Hemp Grocery Bag,Personal Care,88.38726,0.17,81,France,Quimper,Daniel Kelly,33.466
+912,08-05-2024,Recycled Notebook,Personal Care,381.1566,0.2,56,Brazil,Campos,Benjamin Scott,49.766
+913,27-05-2024,Zero-Waste Starter Kit,Personal Care,85.27562,0.18,96,France,Cergy-Pontoise,Liam Thompson,7.557
+914,07-09-2024,Compostable Trash Bags,Home Essentials,479.66248,0.2,35,Germany,Saarbrücken,Jack Brooks,21.037
+915,11-09-2021,Reusable Cotton Pads,Personal Care,318.78832,0.18,29,Brazil,Cristalina,Noah Mitchell,48.873
+916,22-06-2021,Beeswax Food Wraps,Home Essentials,57.09175,0.2,59,Brazil,Acaraú,Harper Morris,34.049
+917,03-01-2024,Solar Lantern,Home Essentials,352.5672,0.19,98,Brazil,Itaberaba,Aiden Hughes,40.451
+918,25-09-2022,Eco-Friendly Detergent,Electronics,93.07305,0.19,87,France,Chenôve,Emma Wright,38.419
+919,01-05-2021,Refillable Cleaning Spray,Electronics,145.35653,0.19,4,Canada,High Prairie,Evelyn Hayes,4.501
+920,31-10-2022,Solar Power Bank,Personal Care,332.39764,0.17,83,Canada,Swift Current,Amelia Ward,5.902
+921,04-06-2023,Eco-Friendly Detergent,Home Essentials,274.03566,0.18,63,France,Boulogne-Billancourt,Evelyn Hayes,6.836
+922,07-03-2025,Plant-Based Shampoo Bar,Electronics,480.32276,0.18,69,France,Sophia Antipolis,Aiden Hughes,28.252
+923,26-10-2024,Eco Yoga Mat,Personal Care,43.87427,0.19,47,Brazil,Ji Paraná,Lucas Murphy,11.525
+924,30-01-2022,Plant-Based Shampoo Bar,Electronics,496.92779,0.18,82,France,Frontignan,Amelia Ward,47.28
+925,05-05-2024,Recycled Paper Towels,Personal Care,279.97249,0.19,57,Canada,Sydney Mines,Aiden Hughes,14.346
+926,17-05-2024,Energy-Efficient LED Bulb,Electronics,497.14806,0.19,55,Brazil,Caxias do Sul,Evelyn Hayes,29.499
+927,04-04-2023,Reusable Cotton Pads,Personal Care,405.17289,0.18,52,Canada,Lachute,Noah Mitchell,6.576
+928,17-06-2021,Refillable Cleaning Spray,Home Essentials,35.78057,0.2,91,Netherlands,Utrecht (stad),Charlotte Cooper,10.423
+929,14-10-2021,Organic Cotton T-Shirt,Personal Care,266.01681,0.18,25,Netherlands,Kerkrade,Emma Wright,17.722
+930,24-12-2024,Recycled Paper Towels,Electronics,143.33704,0.19,89,Canada,Dorchester,Liam Thompson,31.631
+931,13-05-2024,Bamboo Toothbrush,Personal Care,390.71655,0.19,67,Germany,Heilbronn,Lucas Murphy,4.344
+932,28-03-2025,Reusable Cotton Pads,Home Essentials,120.79228,0.17,98,France,Angers,Olivia Bennett,8.316
+933,28-08-2023,Zero-Waste Starter Kit,Electronics,398.09751,0.18,29,Brazil,Porto Calvo,Elijah Lee,29.472
+934,11-12-2021,Biodegradable Phone Case,Electronics,313.46387,0.2,24,Canada,Gibbons,Henry Simmons,33.918
+935,01-10-2021,Refillable Cleaning Spray,Personal Care,56.75524,0.19,11,Canada,New Westminster,Daniel Kelly,25.263
+936,29-06-2022,Hemp Grocery Bag,Personal Care,175.65454,0.17,70,France,La Courneuve,Emma Wright,42.434
+937,13-07-2024,Solar Lantern,Electronics,388.68041,0.19,57,Brazil,Tucano,Emma Wright,48.132
+938,25-02-2023,Recycled Notebook,Home Essentials,279.61954,0.19,89,Denmark,København,Benjamin Scott,3.267
+939,12-11-2022,Biodegradable Phone Case,Personal Care,415.5004,0.2,20,Canada,Markham,Isabella Green,23.647
+940,13-10-2023,Solar Power Bank,Personal Care,199.84823,0.19,38,Luxembourg,Winseler,Ava Rodriguez,33.815
+941,17-04-2024,Zero-Waste Starter Kit,Home Essentials,225.62132,0.19,78,France,Saint-Julien-en-Genevois,Aiden Hughes,42.848
+942,16-10-2023,Reusable Silicone Food Bags,Personal Care,221.28404,0.17,72,France,Paris 03,Emma Wright,20.783
+943,11-02-2023,Eco-Friendly Dish Sponge,Home Essentials,225.35305,0.17,96,Brazil,Franca,Ava Rodriguez,39.361
+944,17-01-2025,Bamboo Toothbrush,Personal Care,158.05028,0.18,60,Bangladesh,Chhātak,Liam Thompson,38.4
+945,11-06-2021,Wool Dryer Balls,Electronics,475.8744,0.18,83,Australia,Sydney,James Carter,26.47
+946,22-10-2023,Energy-Efficient LED Bulb,Electronics,338.90518,0.18,97,France,Caen,James Carter,1.215
+947,22-05-2024,Recycled Notebook,Electronics,314.14451,0.19,62,France,Avranches,Jack Brooks,41.203
+948,25-09-2024,Bamboo Toothbrush,Home Essentials,370.13192,0.19,65,Brazil,Barra Velha,James Carter,15.307
+949,07-11-2022,Energy-Efficient LED Bulb,Home Essentials,337.02572,0.17,65,Netherlands,'s-Hertogenbosch,Jack Brooks,44.428
+950,24-04-2023,Eco-Friendly Detergent,Electronics,239.24363,0.18,43,Brazil,Itambé,Charlotte Cooper,29.352
+951,15-08-2021,Recycled Paper Towels,Personal Care,122.17631,0.18,21,Canada,Weyburn,Lucas Murphy,47.927
+952,27-08-2021,Recycled Paper Towels,Electronics,325.85002,0.19,39,France,Toulouse,James Carter,4.672
+953,04-05-2024,Compostable Trash Bags,Personal Care,363.11088,0.18,78,France,Rungis,Henry Simmons,24.317
+954,13-09-2021,Plant-Based Shampoo Bar,Home Essentials,492.56053,0.18,83,Bangladesh,Sakhipur,Jack Brooks,13.835
+955,30-03-2023,Natural Deodorant Stick,Home Essentials,344.2137,0.18,51,Canada,Smithers,Isabella Green,18.175
+956,13-04-2023,Reusable Cotton Pads,Home Essentials,423.92503,0.17,85,Bangladesh,Netrakona,Isabella Green,6.881
+957,28-01-2023,Refillable Cleaning Spray,Personal Care,172.16266,0.2,64,France,Taverny,Mia Johnson,17.368
+958,21-12-2021,Organic Coffee Pods,Home Essentials,25.60732,0.18,25,France,Tarbes,Liam Thompson,10.49
+959,09-03-2024,Wool Dryer Balls,Home Essentials,81.22365,0.18,71,Brazil,Entre Rios,Harper Morris,27.621
+960,05-10-2024,Natural Deodorant Stick,Personal Care,312.21787,0.2,12,Brazil,Itapetinga,Henry Simmons,31.261
+961,13-02-2023,Solar Power Bank,Home Essentials,55.34903,0.17,91,France,Montpellier,Evelyn Hayes,36.252
+962,15-03-2023,Solar Power Bank,Personal Care,312.04631,0.18,95,Brazil,Andradina,Elijah Lee,41.154
+963,22-08-2024,Energy-Efficient LED Bulb,Home Essentials,423.0027,0.2,90,France,Mérignac,Benjamin Scott,38.522
+964,20-05-2021,Wool Dryer Balls,Electronics,449.03229,0.19,40,Brazil,Itaocara,Sophia Adams,27.174
+965,15-07-2024,Solar Power Bank,Personal Care,64.89837,0.17,56,Canada,Midland,Ava Rodriguez,49.571
+966,25-02-2025,Recycled Notebook,Home Essentials,223.04598,0.18,43,Brazil,Igarapé Miri,Charlotte Cooper,8.003
+967,21-08-2022,Reusable Silicone Food Bags,Electronics,50.82723,0.2,80,Canada,Harrison Brook,Evelyn Hayes,36.17
+968,19-09-2022,Eco Yoga Mat,Personal Care,408.01468,0.17,66,Brazil,Limeira,Jack Brooks,41.268
+969,28-11-2024,Compostable Trash Bags,Home Essentials,118.29724,0.19,42,Brazil,Nova Iguaçu,Amelia Ward,46.831
+970,30-07-2024,Hemp Grocery Bag,Personal Care,199.2414,0.2,82,Brazil,Maragogi,Lucas Murphy,37.454
+971,21-02-2025,Bamboo Toothbrush,Personal Care,426.38894,0.19,88,Brazil,Porto Feliz,Benjamin Scott,5.779
+972,14-01-2022,Refillable Cleaning Spray,Electronics,120.65364,0.17,46,Canada,Drayton Valley,Ava Rodriguez,25.073
+973,25-11-2024,Hemp Grocery Bag,Personal Care,334.84737,0.19,48,Egypt,Kousa,Daniel Kelly,46.566
+974,26-03-2023,Recycled Paper Towels,Personal Care,240.30654,0.2,55,Brazil,Ibiúna,Emma Wright,23.727
+975,09-03-2023,Recycled Paper Towels,Electronics,341.25634,0.19,22,Canada,Abbotsford,Charlotte Cooper,25.973
+976,10-03-2022,Hemp Grocery Bag,Electronics,11.79265,0.17,26,Canada,Québec,Olivia Bennett,5.147
+977,30-12-2021,Wool Dryer Balls,Personal Care,414.48089,0.17,83,France,Paris 10,Sophia Adams,36.661
+978,15-01-2024,Compostable Trash Bags,Personal Care,151.37263,0.17,51,Canada,Timmins,Liam Thompson,12.002
+979,06-07-2024,Wool Dryer Balls,Home Essentials,228.61976,0.18,55,France,Paris 20,Henry Simmons,47.654
+980,19-07-2023,Reusable Cotton Pads,Personal Care,184.14148,0.17,5,Brazil,Corrego Grande,James Carter,30.421
+981,12-06-2023,Solar Garden Light,Personal Care,78.88732,0.18,8,Canada,Brampton,Lucas Murphy,14.241
+982,11-11-2022,Solar Garden Light,Home Essentials,163.23813,0.2,76,Brazil,Nova Era,Aiden Hughes,38.013
+983,20-10-2021,Bamboo Cutlery Set,Electronics,302.72025,0.18,7,Brazil,Balneário Camboriú,Mia Johnson,44.84
+984,26-12-2024,Bamboo Toothbrush,Personal Care,14.98826,0.17,77,Brazil,Pinheiro,James Carter,39.129
+985,22-05-2021,Zero-Waste Starter Kit,Home Essentials,75.72414,0.19,17,France,Avignon,Lucas Murphy,3.717
+986,08-08-2023,Wool Dryer Balls,Electronics,445.13693,0.18,70,France,Corbeil-Essonnes,Harper Morris,20.421
+987,28-04-2024,Natural Deodorant Stick,Home Essentials,374.73257,0.2,3,France,Guérande,James Carter,10.799
+988,09-06-2024,Wool Dryer Balls,Personal Care,134.08624,0.17,61,Brazil,Maracaçumé,Sophia Adams,13.689
+989,18-07-2022,Organic Coffee Pods,Electronics,276.4831,0.18,24,France,Paris 02,Olivia Bennett,41.495
+990,20-04-2024,Refillable Cleaning Spray,Home Essentials,421.3544,0.18,64,France,Périgueux,Aiden Hughes,24.713
+991,22-10-2024,Bamboo Cutlery Set,Electronics,394.94345,0.18,59,Brazil,Arcos,Amelia Ward,9.091
+992,05-09-2021,Energy-Efficient LED Bulb,Electronics,359.28434,0.2,7,France,Méru,Elijah Lee,21.157
+993,30-10-2023,Recycled Paper Towels,Home Essentials,255.01362,0.17,22,Brazil,Mariana,James Carter,39.025
+994,02-09-2024,Energy-Efficient LED Bulb,Personal Care,12.59208,0.18,71,Netherlands,Amsterdam,James Carter,47.204
+995,26-07-2022,Organic Cotton T-Shirt,Home Essentials,18.74567,0.18,87,Brazil,Canguçu,Jack Brooks,21.848
+996,07-07-2021,Biodegradable Phone Case,Electronics,422.73836,0.19,72,Brazil,Parobé,Emma Wright,38.103
+997,30-06-2023,Solar Lantern,Home Essentials,337.38367,0.2,15,France,Millau,James Carter,1.551
+998,17-11-2022,Recycled Paper Towels,Personal Care,390.72127,0.19,48,Brazil,Curitiba,Daniel Kelly,34.752
+999,12-07-2021,Compostable Trash Bags,Electronics,224.30001,0.2,30,Brazil,Pitanga,Isabella Green,9.804
+1000,24-04-2022,Eco-Friendly Detergent,Electronics,10.74157,0.19,73,France,Noisy-le-Grand,Jack Brooks,1.86
